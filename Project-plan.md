@@ -1,3 +1,5 @@
+# Roles in project
+
 <ul id="yui_3_17_2_1_1475309263330_160" type="disc">
  <li>Roles in project. You haveunderstood each team member roles and assigned responsibilities.
 <br>
@@ -44,7 +46,7 @@ There's no project manager/team lead, all major design problems are settled in g
   <li>Which channels are you going
       to use to market your solution? 
 <br>
-<p>Our supervisor, Alex Norta, has kindly offered some potential customers using his own contacts. We are also going to present our project via reddit and habrahabr.</p></li>
+<p>Our supervisor, Alexander Norta, has kindly offered some potential customers using his own contacts. We are also going to present our project via Reddit and Habrahabr.</p></li>
  </ul>
  <li>Scope. You have created the
      list of all tasks you currently foresee need to be delivered in order to

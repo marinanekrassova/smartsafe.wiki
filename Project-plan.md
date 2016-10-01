@@ -1,6 +1,6 @@
 ## Roles in project 
 <p>Responsibilities are distributed as follows:</p>
-* Peeter - Go/NodeJS (<-> Ethereum) application
+* [Peeter](https://github.com/peeterkk) - Go/NodeJS (<-> Ethereum) application
 * [Jaroslav](https://github.com/jakulikov) - Go/NodeJS (<-> Ethereum) application 
 * [Liisi](https://github.com/LiisiMotsharg) - UI/UX
 * [Marina](https://github.com/marinan87) - RESTful web service

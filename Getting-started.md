@@ -2,6 +2,8 @@ TODO: instructions on how to setup development environment
 
 Clone repo
 
+    git clone https://github.com/marinan87/safebox.git
+
     cd safebox
     npm install
     npm install solc -g

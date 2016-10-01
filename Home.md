@@ -4,8 +4,8 @@ TODO:
 
 Keeping files on one hard drive can be risky. Backing up these files via hardware is possible, but is usually inconvenient. Cloud storage makes it convenient, especially in today’s world where data is accessed through different devices -- laptops, smartphones, tablet computers. 
 Cloud storage is usually provided by companies like Dropbox or Google by allowing personal files to be stored and later accessed from their central servers. This approach is sufficient for storing most of regular files, but it has shortcomings for storing files that have critical importance to a company.
-Having data stored in decentralized servers is both a privacy and security risk. 
-In order to store data in the cloud, users must often agree to terms of service that allow their data to be used by the company owning the cloud storage service.
+* Having data stored in decentralized servers is both a privacy and security risk. 
+* In order to store data in the cloud, users must often agree to terms of service that allow their data to be used by the company owning the cloud storage service.
 
 Our goal is to build a file store system, that preserves cloud storage benefits and neglects its drawbacks.
 

@@ -19,3 +19,10 @@ going to measure whether the system satisfies a given requirement. </p><p>
 </p><p id="yui_3_17_2_1_1475309263330_149">Non-functional
 requirement include the initial architectural choices listing what technologies
 you are going to use in order to complete the project. </p>
+
+
+TODO:
+At least two of the functional
+requirements are detailed in the selected format (use case, specification,wireframes,
+...). Links between detailed requirements and tasks in issue tracker are
+present.

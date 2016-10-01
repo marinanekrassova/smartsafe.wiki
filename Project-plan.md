@@ -1,13 +1,10 @@
-# Roles in project
-
-<ul id="yui_3_17_2_1_1475309263330_160" type="disc">
- <li>Roles in project. You haveunderstood each team member roles and assigned responsibilities.
-<br>
-<br>Peeter - Go/NodeJS (<-> Ethereum) application
-<br>Jaroslav - Go/NodeJS (<-> Ethereum) application 
-<br>Liisi - UI/UX
-<br>Marina - RESTful web service
-<br>Taavi - RESTful web service, Go/NodeJS application
+## Roles in project 
+<p>Responsibilities are distributed as follows:</p>
+* Peeter - Go/NodeJS (<-> Ethereum) application
+* [Jaroslav](https://github.com/jakulikov) - Go/NodeJS (<-> Ethereum) application 
+* [Liisi](https://github.com/LiisiMotsharg) - UI/UX
+* [Marina](https://github.com/marinan87) - RESTful web service
+* [Taavi](https://github.com/lasertunguus) - RESTful web service, Go/NodeJS application
 <p>Everyone is a developer and therefore each one has the responsibility to comment/document (and test) their code.
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p></li>
  <li id="yui_3_17_2_1_1475309263330_159">Communication means. You have

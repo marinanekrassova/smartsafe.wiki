@@ -1,6 +1,6 @@
 TODO:
 
-* Short description of the project
+### Short description of the project
 
 Keeping files on one hard drive can be risky. Backing up these files via hardware is possible, but is usually inconvenient. Cloud storage makes it convenient, especially in today’s world where data is accessed through different devices -- laptops, smartphones, tablet computers. 
 Cloud storage is usually provided by companies like Dropbox or Google by allowing personal files to be stored and later accessed from their central servers. This approach is sufficient for storing most of regular files, but it has shortcomings for storing files that have critical importance to a company.
@@ -9,7 +9,7 @@ Cloud storage is usually provided by companies like Dropbox or Google by allowin
 
 Our goal is to build a file store system, that preserves cloud storage benefits and neglects its drawbacks.
 
-* Target group specified. You have clearly identified your target group and have a good understanding how to approach them.
+### Target group specified. You have clearly identified your target group and have a good understanding how to approach them.
 
 Software development companies who want to build their own solutions based on a blockchain-backed secure document management principles described in previous section. Our solution serves thus as a SaaS for this group of customers. Developing of an adequate API is thus part of our solution.
 
@@ -18,7 +18,7 @@ Any small to medium-sized companies needing extra security and privacy for their
 Software startups that use blockchains and do not have money to buy a more expensive infrastructure such as Guardtime to keep their critically important files safe.
 
 We intend to use our contacts and Reddit, Habrahabr etc., to find these people.
-* Links to collaboration tools:
+### Links to collaboration tools:
 1.  <a href="https://trello.com/b/2Z521ING/safebox-agile-board">Trello</a>
 2.  Outlook Calendar (available only for members of private group SafeBox)
 3.  <a href="https://fleep.io/chat?cid=9ge9mU1sRuuRf-uNpbdMkw">Fleep chat</a>

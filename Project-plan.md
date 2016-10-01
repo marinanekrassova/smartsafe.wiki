@@ -22,11 +22,11 @@ There's no project manager/team lead, all major design problems are settled in g
       implement it, will the tests be written, will code be reviewed, who is
       going to verify, who is doing the validation, etc) 
 <br>
-<p>Tasks will be assigned according to work distribution plan and busyness of group members. Since we don't have testers, each member is obliged to write automated unit tests for his code. After task is implemented, it goes to veriphication phase, where at least one member has to verify code and solution> Code verification means: code style check, user tests, implemented task conformit with task specification check.</p></li>
+<p>Tasks will be assigned according to work distribution plan and busyness of group members. Since we don't have testers, each member is obliged to write automated unit tests for his code. After task is implemented, it goes to verification phase, where at least one member has to verify code and solution. Code verification means: code style check, user tests, implemented task conformity with task specification check.</p></li>
   <li>When do you consider something
       ready to be published to the target group for review 
 <br>
-<p></p></li>
+<p>Resuts are meant to be ready for demonstration at the end of each iteration.</p></li>
   <li>How do you gather feedback
       from the end users. 
 <br>Through SurveyMonkey</li>

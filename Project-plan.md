@@ -1,5 +1,6 @@
 <ul id="yui_3_17_2_1_1475309263330_160" type="disc">
  <li>Roles in project. You haveunderstood each team member roles and assigned responsibilities.
+<br>
 <br>Peeter - Go/NodeJS (<-> Ethereum) application
 <br>Jaroslav - Go/NodeJS (<-> Ethereum) application 
 <br>Liisi - UI/UX
@@ -9,7 +10,8 @@
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p></li>
  <li id="yui_3_17_2_1_1475309263330_159">Communication means. You have
      agreed among yourselves &nbsp;how and
-     when and via which channels you are going to communicate. 
+     when and via which channels you are going to communicate.
+<br>
 <p>Thursday and saturday are reserved for collaborative work, if needed. The Fleep system is in use for communication plus we have exchanged our phone numbers for urgent cases.</p></li>
  <li>Work process. You have
      understood how you are going to work together and have explained this to
@@ -23,6 +25,7 @@ There's no project manager/team lead, all major design problems are settled in g
       ready to be published to the target group for review </li>
   <li>How do you gather feedback
       from the end users. 
+<br>
 <br>Through ServeyMonkey</li>
   <li>What is the definition of DONE
       on a task</li>

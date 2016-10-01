@@ -1,10 +1,12 @@
 <ul id="yui_3_17_2_1_1475309263330_160" type="disc">
- <li>Roles in project. You haveunderstood each team member roles and assigned responsibilities.  
+ <li>Roles in project. You haveunderstood each team member roles and assigned responsibilities.</li>
 <br>Peeter - Go/NodeJS (<-> Ethereum) application
 <br>Jaroslav - Go/NodeJS (<-> Ethereum) application 
 <br>Liisi - UI/UX
 <br>Marina - RESTful web service
-<br>Taavi - RESTful web service, Go/NodeJS application</p></li>
+<br>Taavi - RESTful web service, Go/NodeJS application
+Everyone is a developer and therefore each one has the responsibility to comment/document (and test) their code.
+There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p>
  <li id="yui_3_17_2_1_1475309263330_159">Communication means. You have
      agreed among yourselves &nbsp;how and
      when and via which channels you are going to communicate. </li>

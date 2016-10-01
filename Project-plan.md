@@ -7,14 +7,11 @@
 * [Taavi](https://github.com/lasertunguus) - RESTful web service, Go/NodeJS application
 <p>Everyone is a developer and each has the responsibility to do black-box testing, as well as maintain documentation.
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p>
- <li id="yui_3_17_2_1_1475309263330_159">Communication means. You have
-     agreed among yourselves &nbsp;how and
-     when and via which channels you are going to communicate.
-<br>
-<p>Thursday and Saturday are reserved for collaborative work, if needed. The Fleep system is in use for communication plus we have exchanged our phone numbers for urgent cases.</p></li>
- <li>Work process. You have
-     understood how you are going to work together and have explained this to
-     your supervisor. Your supervisor should understand at minimum: </li>
+
+## Communication means
+<p>Thursday and Saturday are reserved for collaborative work, if needed. The Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Safebox is created in TUT Outlook and each team member has shared his/her availability calendar.</p>
+
+## Work process
  <ul type="circle">
   <li>How you are internally going
       to build the accepted solution (who assigns the tasks, who is going to

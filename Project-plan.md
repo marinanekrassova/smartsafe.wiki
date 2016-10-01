@@ -5,8 +5,8 @@
 * [Liisi](https://github.com/LiisiMotsharg) - UI/UX
 * [Marina](https://github.com/marinan87) - RESTful web service
 * [Taavi](https://github.com/lasertunguus) - RESTful web service, Go/NodeJS application
-<p>Everyone is a developer and each has the responsibility to do testing and maintain documentation.
-There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p></li>
+<p>Everyone is a developer and each has the responsibility to do black-box testing, as well as maintain documentation.
+There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p>
  <li id="yui_3_17_2_1_1475309263330_159">Communication means. You have
      agreed among yourselves &nbsp;how and
      when and via which channels you are going to communicate.

@@ -29,16 +29,18 @@ There's no project manager/team lead, all major design problems are settled in g
 <p></p></li>
   <li>How do you gather feedback
       from the end users. 
-<br>
 <br>Through SurveyMonkey</li>
   <li>What is the definition of DONE
       on a task</li>
-1. Code is committed to repository
-2. All acceptance criteria for the task are met
-3. No violations of coding guidelines.
-4. No TODOs of FIXMEs in the code (exception - when TODO is accompanied by the number of corresponding story)
-5. Peer review completed (also includes black box testing).
-6. All models, documentation, etc. are updated on the Wiki.
+<ol>
+<li> Code is committed to repository
+<li> All acceptance criteria for the task are met
+<li> No violations of coding guidelines.
+<li> No TODOs of FIXMEs in the code (exception - when TODO is accompanied by the number of corresponding story)
+<li> Code is sufficiently covered by unit tests.
+<li> Peer review completed (also includes black box testing).
+<li> All models, documentation, etc. are updated on the Wiki.
+</ol>
   <li>Which channels are you going
       to use to market your solution? </li>
  </ul>

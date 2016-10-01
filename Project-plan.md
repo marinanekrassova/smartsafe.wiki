@@ -12,7 +12,7 @@ There's no project manager/team lead, all major design problems are settled in g
      agreed among yourselves &nbsp;how and
      when and via which channels you are going to communicate.
 <br>
-<p>Thursday and saturday are reserved for collaborative work, if needed. The Fleep system is in use for communication plus we have exchanged our phone numbers for urgent cases.</p></li>
+<p>Thursday and Saturday are reserved for collaborative work, if needed. The Fleep system is in use for communication plus we have exchanged our phone numbers for urgent cases.</p></li>
  <li>Work process. You have
      understood how you are going to work together and have explained this to
      your supervisor. Your supervisor should understand at minimum: </li>
@@ -20,13 +20,17 @@ There's no project manager/team lead, all major design problems are settled in g
   <li>How you are internally going
       to build the accepted solution (who assigns the tasks, who is going to
       implement it, will the tests be written, will code be reviewed, who is
-      going to verify, who is doing the validation, etc) </li>
+      going to verify, who is doing the validation, etc) 
+<br>
+<p>Tasks will be assigned according to work distribution plan and busyness of group members. Since we don't have testers, each member is obliged to write automated unit tests for his code. After task is implemented, it goes to veriphication phase, where at least one member has to verify code and solution> Code verification means: code style check, user tests, implemented task conformit with task specification check.</p></li>
   <li>When do you consider something
-      ready to be published to the target group for review </li>
+      ready to be published to the target group for review 
+<br>
+<p></p></li>
   <li>How do you gather feedback
       from the end users. 
 <br>
-<br>Through ServeyMonkey</li>
+<br>Through SurveyMonkey</li>
   <li>What is the definition of DONE
       on a task</li>
   <li>Which channels are you going

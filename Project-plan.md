@@ -1,6 +1,10 @@
 <ul id="yui_3_17_2_1_1475309263330_160" type="disc">
- <li>Roles in project. You have
-     understood each team member roles and assigned responsibilities. </li>
+ <li>Roles in project. You haveunderstood each team member roles and assigned responsibilities.  
+<p>Peeter - Go/NodeJS (<-> Ethereum) application
+Jaroslav - Go/NodeJS (<-> Ethereum) application 
+Liisi - UI/UX
+Marina - RESTful web service
+Taavi - RESTful web service, Go/NodeJS application</p></li>
  <li id="yui_3_17_2_1_1475309263330_159">Communication means. You have
      agreed among yourselves &nbsp;how and
      when and via which channels you are going to communicate. </li>

@@ -9,7 +9,12 @@ TODO: instructions on how to setup development environment
 ## Install 
 
     cd safebox
+
+
     npm install
+
+If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)
+
     npm install solc -g
 
 ## Set up Dropbox config

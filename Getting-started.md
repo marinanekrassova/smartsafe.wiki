@@ -5,11 +5,12 @@ Clone repo
     git clone https://github.com/marinan87/safebox.git
 
     cd safebox
+    npm install
 
 If you get an error about `scrypt` or `node-gyp`, follow instructions [here](https://github.com/nodejs/node-gyp) to install required pre-requisites.
 
-    npm install
     npm install solc -g
+
     cp dropbox-auth.json.example dropbox-auth.json
 
 [Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create) (actually, we _should_ probably only use one key per app, instead of everyone creating their own? But for now it will suffice)

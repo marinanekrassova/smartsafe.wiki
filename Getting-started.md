@@ -50,6 +50,7 @@ Run safebox client and server in separate console windows:
 # Windows
 
 There is dependency `scrpyt`, which has uses `node-gyp` to build. However, any attempts to install `scrypt` on Windows 10 have failed this far. Any assistance would be welcome :)
+
 See:  
 * https://github.com/barrysteyn/node-scrypt/issues/135
 * https://github.com/nodejs/node-gyp/issues/629

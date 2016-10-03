@@ -6,6 +6,11 @@ Clone repo
 
     cd safebox
     npm install
+
+If ´npm install´ fails with error _Failed at the scrypt@6.0.3 install script 'node-gyp rebuild'._ (likely on Windows), install node-gyp
+
+    npm install node-gyp -g
+
     npm install solc -g
     cp dropbox-auth.json.example dropbox-auth.json
 

@@ -13,10 +13,6 @@ TODO: instructions on how to setup development environment
 
 If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)
 
-### Install Solicity compiler
-
-    npm install solc -g
-
 ## Set up Dropbox config
 
     cp dropbox-auth.json.example dropbox-auth.json
@@ -36,7 +32,7 @@ http://ethdocs.org/en/latest/contracts-and-transactions/contracts.html#testing-c
 
 Start geth in one console window:
     
-    geth --dev --ipcpath safebox --rpc --solc /usr/local/bin/solcjs
+    geth --dev --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
 
 Start geth console in another window: 
     

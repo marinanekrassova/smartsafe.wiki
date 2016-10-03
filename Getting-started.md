@@ -38,9 +38,17 @@ Start geth in one console window:
     
     geth --dev --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
 
+
 Start geth console in another window: 
-    
-    geth --dev attach ipc:/tmp/ethereum_dev_mode/safebox
+
+* Windows
+
+        geth --dev attach ipc:\\.\pipe\safebox
+
+* Linux
+
+        geth --dev attach ipc:/tmp/ethereum_dev_mode/safebox
+
 
 Mine some blocks (follow first comment: http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network)
 

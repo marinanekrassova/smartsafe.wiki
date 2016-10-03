@@ -1,17 +1,21 @@
 TODO: instructions on how to setup development environment
 
-# Linux
-
-## Clone repo
+# Clone repo
 
     git clone https://github.com/marinan87/safebox.git
+
+# Client
 
 ## Install 
 
     cd safebox
     npm install
 
-If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)
+There is dependency `scrpyt`, which has uses `node-gyp` to build itself. If you run into errors during initial `npm install`, try to install `node-gyp` following instructions [here](https://github.com/nodejs/node-gyp).
+
+_If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)
+
+Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership._
 
 ## Set up Dropbox config
 
@@ -43,16 +47,14 @@ Mine some blocks (follow first comment: http://ethereum.stackexchange.com/questi
 
 Run safebox client and server in separate console windows:
     
-    run ./server.sh
+### Linux
 
-    run ./client.sh
+    ./server.sh     # run server
 
+    ./client.sh     # run client
 
-# Windows
+### Windows
 
-There is dependency `scrpyt`, which has uses `node-gyp` to build. However, any attempts to install `scrypt` on Windows 10 have failed this far. Any assistance would be welcome :)
+    npm run-script startServer     # run server
 
-See:  
-* https://github.com/barrysteyn/node-scrypt/issues/135
-* https://github.com/nodejs/node-gyp/issues/629
-* https://github.com/nodejs/node-gyp/issues/629#issuecomment-153196245
+    npm start                      # run client

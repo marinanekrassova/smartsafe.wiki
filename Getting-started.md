@@ -53,6 +53,8 @@ Start geth console in another window:
 Mine some blocks (follow first comment: http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network)
 
 
+-------- Haven't gotten things below this line to run yet ---------
+
 Run safebox client and server in separate console windows:
     
 ### Linux

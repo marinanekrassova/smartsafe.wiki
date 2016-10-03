@@ -6,7 +6,7 @@ Clone repo
 
     cd safebox
 
-´scrypt´ uses ´node-gyp´ internally (somewhere, anyone interested can go and find the place). Therefore we also need to install ´node-gyp´. Instructions can be found [here](https://github.com/nodejs/node-gyp) 
+`scrypt` uses `node-gyp` internally (somewhere, anyone interested can go and find the place). Therefore we also need to install ´node-gyp´. Instructions can be found [here](https://github.com/nodejs/node-gyp) 
 
     npm install
     npm install solc -g

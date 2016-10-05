@@ -15,7 +15,7 @@ There is dependency `scrypt`, which uses `node-gyp` to build itself. If you run 
 
 _If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)_
 
-_Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership._
+_Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership. There are times when you do not want to change ownership of the default directory that npm uses (i.e. /usr)_ https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
 ## Set up Dropbox config
 
@@ -25,6 +25,7 @@ _Another possible reason: some file/folder in node_modules has owner screwed up.
 Replace placeholders in `dropbox-auth.json` with your credentials.
 
 ## Install testrpc (client for testing) & truffle (smart contract testing)
+For testrpc you’ll need Python and pip.
 
     npm install -g ethereumjs-testrpc
 https://github.com/ethereumjs/testrpc

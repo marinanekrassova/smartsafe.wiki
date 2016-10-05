@@ -2,7 +2,7 @@ TODO: instructions on how to setup development environment
 
 # Clone repo
 
-    git clone https://github.com/marinan87/safebox.git
+    git clone https://github.com/marinan87/smartsafe.git
 
 # Client
 

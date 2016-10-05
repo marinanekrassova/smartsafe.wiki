@@ -38,8 +38,10 @@ https://github.com/consensys/truffle
 
 ### Run things
     truffle init
+
 Now start a client node in a new console window
-`testrpc`
+
+    testrpc
 
 
 ## 2 Geth setup (don't scroll down from here until TBA)

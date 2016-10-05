@@ -27,9 +27,10 @@ Replace placeholders in `dropbox-auth.json` with your credentials.
 ## Install testrpc (client for testing) & truffle (smart contract testing)
 
     npm install -g ethereumjs-testrpc
-    https://github.com/ethereumjs/testrpc
+https://github.com/ethereumjs/testrpc
+
     npm install -g truffle
-    https://github.com/consensys/truffle
+https://github.com/consensys/truffle
 
 ## Install geth 
 

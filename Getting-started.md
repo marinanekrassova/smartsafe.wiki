@@ -24,6 +24,13 @@ _Another possible reason: some file/folder in node_modules has owner screwed up.
 [Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create) (actually, we _should_ probably only use one key per app, instead of everyone creating their own? But for now it will suffice)
 Replace placeholders in `dropbox-auth.json` with your credentials.
 
+## Install testrpc (client for testing) & truffle (smart contract testing)
+
+    npm install -g ethereumjs-testrpc
+    https://github.com/ethereumjs/testrpc
+    npm install -g truffle
+    https://github.com/consensys/truffle
+
 ## Install geth 
 
 Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum

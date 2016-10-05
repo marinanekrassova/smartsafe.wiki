@@ -24,9 +24,11 @@ _Another possible reason: some file/folder in node_modules has owner screwed up.
 [Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create) (actually, we _should_ probably only use one key per app, instead of everyone creating their own? But for now it will suffice)
 Replace placeholders in `dropbox-auth.json` with your credentials.
 
-## Testing env setup
-### 1 Install testrpc (client for testing) & truffle (smart contract testing)
-For testrpc you’ll need Python and pip.
+## 1 Testing env setup
+### Install testrpc (client for testing) & truffle (smart contract testing)
+For testrpc you’ll need Python and pip. For Truffle, solc:
+
+    apt get solc
 
     npm install -g ethereumjs-testrpc
 https://github.com/ethereumjs/testrpc
@@ -34,12 +36,19 @@ https://github.com/ethereumjs/testrpc
     npm install -g truffle
 https://github.com/consensys/truffle
 
-## Geth setup (don't scroll down from here until TBA)
+### Run things
+    truffle init
+Now start a client node in a new console window
+    testrpc
+    testrpc
+
+
+## 2 Geth setup (don't scroll down from here until TBA)
 ### Install geth 
 
 Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
-### Run things on Geth
+### Run things
 
 Start geth in one console window:
     

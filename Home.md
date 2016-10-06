@@ -21,6 +21,4 @@ We intend to use our contacts and Reddit, Habrahabr etc., to find these people.
 
 ### Links to collaboration tools
 * <a href="https://fleep.io/chat?cid=9ge9mU1sRuuRf-uNpbdMkw">Fleep chat</a>
-* <a href="https://outlook.office365.com/owa/?path=/group/safebox@live.ttu.ee/calendar">Outlook Calendar</a> (available only for members of private group SafeBox)
-* <a href="https://trello.com/b/2Z521ING/safebox-agile-board">Trello</a>
-* our emails, contact numbers (hide from public view)
+* <a href="https://outlook.office365.com/owa/?path=/group/safebox@live.ttu.ee/calendar">Outlook Calendar</a> (available only for members of private group Smartsafe)

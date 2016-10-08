@@ -9,7 +9,7 @@
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p>
 
 ## Communication means
-<p>Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar. Links to collaboration tools can be found on the [Useful links](https://github.com/marinan87/smartsafe/wiki/Useful-links) Wiki page.</p>
+Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar. Links to collaboration tools can be found on the [Useful links](https://github.com/marinan87/smartsafe/wiki/Useful-links) Wiki page.
 
 ## Work process
 

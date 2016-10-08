@@ -31,6 +31,7 @@ Thursday evenings and Saturday are reserved for collaborative work, if needed. F
 <li> All acceptance criteria for the task are met.
 <li> No violations of coding guidelines.
 <li> No TODOs of FIXMEs in the code (exception - when TODO is accompanied by the number of corresponding story).
+<li> No commented out code & No dead code.
 <li> Code is sufficiently covered by unit (and service) tests.
 <li> Peer review completed (also includes manual testing).
 <li> All models, documentation, etc. are updated on the Wiki.

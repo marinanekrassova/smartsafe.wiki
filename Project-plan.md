@@ -5,11 +5,11 @@
 * [Liisi](https://github.com/LiisiMotsharg) - UI/UX
 * [Marina](https://github.com/marinan87) - RESTful web service
 * [Taavi](https://github.com/lasertunguus) - RESTful web service, Go/NodeJS application
-<p>Everyone is a developer and each has the responsibility to do black-box testing, as well as maintain documentation.
+<p>Everyone is a developer and each has the responsibility to write code, perform black-box testing, maintain documentation, as well as review other's work.
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p>
 
 ## Communication means
-<p>Thursday and Saturday are reserved for collaborative work, if needed. The Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Safebox is created in TUT Outlook and each team member has shared his/her availability calendar.</p>
+<p>Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar.</p>
 
 ## Work process
 
@@ -19,18 +19,18 @@ There's no project manager/team lead, all major design problems are settled in g
 <p>Tasks will be assigned according to work distribution plan and busyness of group members. Since we don't have testers, each member is obliged to write automated unit tests for his code. After task is implemented, it goes to verification phase, where at least one member has to verify code and solution. Code verification means: code style check, user tests, implemented task conformity with task specification check.</p>
 
 ### When do we consider something ready to be published to the target group for review?
-<p>Resuts are meant to be ready for demonstration at the end of each iteration.</p>
+<p>Results are meant to be ready for demonstration at the end of each iteration.</p>
  
 ### How do we gather feedback from the end users?
 <p>Through SurveyMonkey questionnaire.</p>
 
 ### What is the definition of DONE on a task?
 <ol>
-<li> Code is committed to repository
-<li> All acceptance criteria for the task are met
+<li> Working code is committed to repository.
+<li> All acceptance criteria for the task are met.
 <li> No violations of coding guidelines.
-<li> No TODOs of FIXMEs in the code (exception - when TODO is accompanied by the number of corresponding story)
-<li> Code is sufficiently covered by unit tests.
+<li> No TODOs of FIXMEs in the code (exception - when TODO is accompanied by the number of corresponding story).
+<li> Code is sufficiently covered by unit (and service) tests.
 <li> Peer review completed (also includes black box testing).
 <li> All models, documentation, etc. are updated on the Wiki.
 </ol>

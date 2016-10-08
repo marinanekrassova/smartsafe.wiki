@@ -1,14 +1,4 @@
-<p>Technological solution. Description of the technological solution and papers used.</p>
-
-TODO:
-- (Marina) UML sequence diagrams (drawn on Monday)
-
-1. Registration of a new user:
-https://drive.google.com/file/d/0ByafvCFPJdLOVklTX3hxb241VDQ/view?usp=sharing
-![scenario- registration of a new user](https://cloud.githubusercontent.com/assets/22557661/19215640/e553eb6e-8dab-11e6-91dd-1ad750947f48.png)
-
-- (Marina - REST) high-level architecture (component diagram)
-- links to papers and articles
+TODO: 
 
 What technological approaches do you intend to use to solve the problem?
 
@@ -17,15 +7,28 @@ What technological approaches do you intend to use to solve the problem?
 with the Ethereum client and Dropbox API
 * RESTful web service with clear API for external developers
 
-Explanation of the motivation for technological solution
 
-(1) TUT MSc student’s thesis (in progress) supervised by Dr. Alexander H. Norta
-(2) https://storj.io/metadisk.pdf
+## Most important interactions
+
+###  Registration of a new user
+https://drive.google.com/file/d/0ByafvCFPJdLOVklTX3hxb241VDQ/view?usp=sharing
+![scenario- registration of a new user](https://cloud.githubusercontent.com/assets/22557661/19215640/e553eb6e-8dab-11e6-91dd-1ad750947f48.png)
+
+### Uploading and sharing the file
+TODO
+### Receiving the file
+TODO
+
+## High-level architecture of RESTful web service
+TODO
+
+## Papers and articles
 These papers will give us information on how to best build a decentralized system that is both
 secure and private. The first will be used to learn about this in the context of the Ethereum
 blockchain network and Dropbox, while the other gives additional technical insights into
 implementing our project.
-
+* TUT MSc student’s thesis (in progress) supervised by Dr. Alexander H. Norta
+* https://storj.io/metadisk.pdf
 
 ## List of development tools
 * [Geth](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum)

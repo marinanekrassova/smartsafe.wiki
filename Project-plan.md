@@ -5,8 +5,8 @@
 * [Liisi](https://github.com/LiisiMotsharg) - UI/UX
 * [Marina](https://github.com/marinan87) - RESTful web service + Integration
 * [Taavi](https://github.com/lasertunguus) - RESTful web service + Go/NodeJS application + Promotion
-<p>Everyone is a developer and each has the responsibility to write code, perform black-box testing, maintain documentation, as well as review work done by others.
-There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p>
+Everyone is a developer and each has the responsibility to write code, perform black-box testing, maintain documentation, as well as review work done by others.
+There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.
 
 ## Communication means
 Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar. Links to collaboration tools can be found on the [Useful links](https://github.com/marinan87/smartsafe/wiki/Useful-links) Wiki page.

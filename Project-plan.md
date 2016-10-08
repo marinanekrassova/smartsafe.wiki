@@ -5,6 +5,7 @@
 * [Liisi](https://github.com/LiisiMotsharg) - UI/UX
 * [Marina](https://github.com/marinan87) - RESTful web service + Integration
 * [Taavi](https://github.com/lasertunguus) - RESTful web service + Go/NodeJS application + Promotion
+
 Everyone is a developer and each has the responsibility to write code, perform black-box testing, maintain documentation, as well as review work done by others.
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.
 

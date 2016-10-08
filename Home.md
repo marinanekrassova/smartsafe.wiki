@@ -8,11 +8,11 @@ Cloud storage is usually provided by companies like Dropbox or Google by allowin
 
 Our goal is to build a file storage and sharing system, that retains cloud storage benefits and softens its drawbacks. The main idea is to combine services offered by large cloud storage providers with blockchain-based solution that guarantees the immutability of the file stored in the cloud. The framework we are intended to build opens the door to the wide range of applications in the development of new secure file storage based solutions.
 
-### Target group specified. You have clearly identified your target group and have a good understanding how to approach them.
+### Our target group
 
-Software development companies who want to build their own solutions based on a blockchain-backed secure document management principles described in previous section. Our solution serves thus as a SaaS for this group of customers. Developing of an adequate API is thus part of our solution.
+Software development companies who want to build their own solutions based on a blockchain-backed secure document management principles. Our solution serves thus as a SaaS for this group of customers. Developing of an adequate API is thus an important part of our solution.
 
-Any small to medium-sized companies needing extra security and privacy for their cloud storage. Solution will provide proof that (critical) files in their cloud have not been tampered with and are private when encryption is used.
+Any small to medium-sized companies needing extra security and privacy for their cloud storage. Solution will provide proof that (critical) files in their cloud have not been tampered with and are kept private when encryption is used.
 
 Software startups that use blockchains and do not have money to buy a more expensive infrastructure such as Guardtime to keep their critically important files safe.
 

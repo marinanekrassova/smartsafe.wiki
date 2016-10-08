@@ -6,9 +6,9 @@ Cloud storage is usually provided by companies like Dropbox or Google by allowin
 * In order to store data in the cloud, users must often agree to terms of service that allow their data to be used by the company owning the cloud storage service.
 * If a link to the file was shared with some other user at some point of time, this user can never be sure that he or she deals with the original file and not the modified version of it. 
 
-Our goal is to build a file storage and sharing system, that retains cloud storage benefits and softens its drawbacks. The main idea is to combine services offered by large cloud storage providers with blockchain-based solution that guarantees the immutability of the file stored in the cloud. The framework we are intended to build opens the door to the wide range of applications in the development of new secure file storage based solutions.
+Our goal is to build a file storage and sharing system, that retains cloud storage benefits and mitigates its drawbacks. The main idea is to combine services offered by large cloud storage providers with blockchain-based solution that guarantees the immutability of the file stored in the cloud. The framework we are intended to build opens the door to the wide range of applications in the development of new secure file storage based solutions.
 
-### Our target group
+## Our target group
 
 Software development companies who want to build their own solutions based on a blockchain-backed secure document management principles. Our solution serves thus as a SaaS for this group of customers. Developing of an adequate API is thus an important part of our solution.
 
@@ -17,3 +17,5 @@ Any small to medium-sized companies needing extra security and privacy for their
 Software startups that use blockchains and do not have money to buy a more expensive infrastructure such as Guardtime to keep their critically important files safe.
 
 We intend to use our contacts, as well as Reddit and Habrahabr, to find these people.
+
+

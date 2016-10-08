@@ -4,8 +4,6 @@ TODO:
 - (Marina) UML sequence diagrams (drawn on Monday)
 - (Marina - REST) high-level architecture (component diagram)
 - links to papers and articles
-- development tools used
-
 
 What technological approaches do you intend to use to solve the problem?
 
@@ -22,3 +20,16 @@ These papers will give us information on how to best build a decentralized 
 secure and private. The first will be used to learn about this in the context of the Ethereum
 blockchain network and Dropbox, while the other gives additional technical insights into
 implementing our project.
+
+
+## List of development tools
+* [Geth](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum)
+* [npm](https://www.npmjs.com/)
+* [Electron](http://electron.atom.io/)
+* [testrpc](https://github.com/ethereumjs/testrpc) 
+* [truffle](https://github.com/consensys/truffle)
+* [Eclipse Mars II (+plugins: Spring Tools Suite, M2E, EGit)](http://www.eclipse.org/downloads/packages/release/Mars/2)
+* Apache Tomcat 7
+* Apache Maven 3
+* SoapUI
+* Git (hosted at GitHub)

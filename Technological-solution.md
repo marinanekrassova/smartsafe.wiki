@@ -2,6 +2,11 @@
 
 TODO:
 - (Marina) UML sequence diagrams (drawn on Monday)
+
+1. Registration of a new user:
+https://drive.google.com/file/d/0ByafvCFPJdLOVklTX3hxb241VDQ/view?usp=sharing
+![Scenario: Registration of a new user](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Scenario-%20Registration%20of%20a%20new%20user.png)
+
 - (Marina - REST) high-level architecture (component diagram)
 - links to papers and articles
 

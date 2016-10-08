@@ -1,5 +1,5 @@
 - (Peeter, Liisi, Taavi, Jaroslav) Tasks for [Smartsafe-Eth](https://github.com/marinan87/smartsafe/projects/2) should be entered and assigned to team members. In case you need a source of inspiration, you might want to have a look at the tasks descriptions in [Smartsafe-REST](https://github.com/marinan87/smartsafe/projects/1) project. Tasks are planned into iterations (see Milestones) and contain initial estimation about the amount of work involved (see Labels).
 - (All) Tasks related to implementation of new functionality have to be linked to the detailed requirements (will be specified on Monday 10.10).
-- (All) Functional and non-functional requirements.
+- (All) Functional and non-functional requirements + links from issues to corresponding requirements
 - (Marina) UML sequence diagrams (draft)
 - (Marina) High-level architecture of REST (draft) 

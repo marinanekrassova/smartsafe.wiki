@@ -34,4 +34,5 @@ implementing our project.
 * [SoapUI](https://www.soapui.org)
 * Git (hosted at [GitHub](https://github.com))
 * TODO: DBMS
-* Enterprise Architect + [draw.io](www.draw.io)
+* [Sparx Enterprise Architect](http://www.sparxsystems.com.au/) + [draw.io](www.draw.io)
+* ...

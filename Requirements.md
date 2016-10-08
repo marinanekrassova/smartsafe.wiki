@@ -12,8 +12,7 @@ the system do for these users. </p><p>
 At least two of the functional
 requirements are detailed in the selected format (use case, specification,wireframes,
 ...). Links between detailed requirements and tasks in issue tracker are
-present.
-
+present.</p>
 
 * Uploading file to Dropbox and getting a shareable link
 * Encryption and decryption of both the file and the link with the user’s private and public
@@ -22,7 +21,7 @@ keys
 network
 
 
-</p><p><b>Non-functional
+<p><b>Non-functional
 requirements</b>. You have
 listed the most important non-functional requirements. There is at least five <i>measurable</i>
 non-functional requirements present. You have noted the requirements down in

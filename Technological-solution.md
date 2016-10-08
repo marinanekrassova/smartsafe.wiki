@@ -5,7 +5,7 @@ TODO:
 
 1. Registration of a new user:
 https://drive.google.com/file/d/0ByafvCFPJdLOVklTX3hxb241VDQ/view?usp=sharing
-![Scenario: Registration of a new user](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Scenario-%20Registration%20of%20a%20new%20user.png)
+<iframe frameborder="0" style="width:100%;height:-3087px" src="https://www.draw.io/?chrome=0&lightbox=1&edit=https%3A%2F%2Fwww.draw.io%2F%23G0ByafvCFPJdLOVklTX3hxb241VDQ&nav=1#G0ByafvCFPJdLOVklTX3hxb241VDQ"></iframe>
 
 - (Marina - REST) high-level architecture (component diagram)
 - links to papers and articles

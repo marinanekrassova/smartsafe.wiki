@@ -15,9 +15,13 @@ Thursday evenings and Saturday are reserved for collaborative work, if needed. F
 ## Work process
 
 ### How are we going to build the accepted solution?
-      (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is
-      going to verify, who is doing the validation, etc) 
-<p>Tasks will be assigned according to work distribution plan and busyness of group members. Since we don't have testers, each member is obliged to write automated unit tests for his code. After task is implemented, it goes to verification phase, where at least one member has to verify code and solution. Code verification means: code style check, user tests, implemented task conformity with task specification check.</p>
+<p>Tasks will be assigned according to specializations and busyness of group members. By default, we assume that the person who created the task will do the implementation (creator = assignee), but upon agreement with task creator any other member can take it over. As a part of an overall quality management strategy, each member is obliged to write automated unit tests for his/her code. After task is implemented, it goes to verification phase, which involves black box testing (according to task's acceptance criteria) and code review (according to general coding guidelines). Since we don't have a dedicated QA engineer in our team, manual verification will be done by the person who reviews the task. Verification of the task should be done by person who specializes on the same part as the implementer. Generally, this means that we have following groups of reviewers:
+<ul>
+<li>Peeter, Jaroslav, Taavi - client-related tasks
+<li>Taavi, Marina - server-related tasks
+<li>(TBD) Liisi is an exception from this rule. She could be reviewed by anyone and can do the reviews for anyone.
+</ul>
+</p>
 
 ### When do we consider something ready to be published to the target group for review?
 <p>Results are meant to be ready for demonstration at the end of each iteration.</p>

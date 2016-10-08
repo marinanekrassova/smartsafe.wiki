@@ -42,4 +42,4 @@ First results are meant to be ready for demonstration to test users (volunteers 
 </ol>
 
 ### Which channels are we going to use to market your solution? 
-Our supervisor, Alexander Norta, has kindly offered some potential customers using his own contacts. We are also going to present our project via [Reddit](www.reddit.com) and [Habrahabr](www.habrahabr.ru).
+Our supervisor, Alexander Norta, has kindly offered some potential customers using his own contacts. We are also going to present our project via [Reddit](http://www.reddit.com) and [Habrahabr](http://habrahabr.ru).

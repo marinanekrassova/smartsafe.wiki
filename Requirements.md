@@ -39,4 +39,4 @@ algorithm (in the case of Ethereum, this is currently Proof Of Work) to ve
 has not changed. If we store the hash of the file on it, the user can be certain it is the
 same file they uploaded previously.
 * Operability ­ the application needs to be lightweight and incur minimal download/upload
-delay.
+delay (see issues #10 and #19).

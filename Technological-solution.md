@@ -28,8 +28,10 @@ implementing our project.
 * [Electron](http://electron.atom.io/)
 * [testrpc](https://github.com/ethereumjs/testrpc) 
 * [truffle](https://github.com/consensys/truffle)
-* [Eclipse Mars II (+plugins: Spring Tools Suite, M2E, EGit)](http://www.eclipse.org/downloads/packages/release/Mars/2)
-* Apache Tomcat 7
-* Apache Maven 3
-* SoapUI
-* Git (hosted at GitHub)
+* [Eclipse Mars II](http://www.eclipse.org/downloads/packages/release/Mars/2) (+plugins: Spring Tools Suite, M2E, EGit)
+* [Apache Tomcat 7](https://tomcat.apache.org/download-70.cgi)
+* [Apache Maven 3](https://maven.apache.org/download.cgi)
+* [SoapUI](https://www.soapui.org)
+* Git (hosted at [GitHub](https://github.com))
+* TODO: DBMS
+* Enterprise Architect + [draw.io](www.draw.io)

@@ -1,15 +1,15 @@
 ## Roles in project 
-<p>Responsibilities are distributed as follows:</p>
-* [Peeter](https://github.com/peeterkk) - Go/NodeJS (<-> Ethereum) application
-* [Jaroslav](https://github.com/jakulikov) - Go/NodeJS (<-> Ethereum) application + Encryption
+<p>Currently responsibilities are distributed as follows:</p>
+* [Peeter](https://github.com/peeterkk) - Go/NodeJS (<-> Ethereum) application + Promotion
+* [Jaroslav](https://github.com/jakulikov) - Go/NodeJS (<-> Ethereum) application + Crypto stuff
 * [Liisi](https://github.com/LiisiMotsharg) - UI/UX
-* [Marina](https://github.com/marinan87) - RESTful web service
-* [Taavi](https://github.com/lasertunguus) - RESTful web service, Go/NodeJS application
-<p>Everyone is a developer and each has the responsibility to write code, perform black-box testing, maintain documentation, as well as review other's work.
+* [Marina](https://github.com/marinan87) - RESTful web service + Integration
+* [Taavi](https://github.com/lasertunguus) - RESTful web service + Go/NodeJS application + Promotion
+<p>Everyone is a developer and each has the responsibility to write code, perform black-box testing, maintain documentation, as well as review work done by others.
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.</p>
 
 ## Communication means
-<p>Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar.</p>
+<p>Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar. Links to collaboration tools can be found on the [corresponding](https://github.com/marinan87/smartsafe/wiki/Useful-links) Wiki page.</p>
 
 ## Work process
 
@@ -31,7 +31,7 @@ There's no project manager/team lead, all major design problems are settled in g
 <li> No violations of coding guidelines.
 <li> No TODOs of FIXMEs in the code (exception - when TODO is accompanied by the number of corresponding story).
 <li> Code is sufficiently covered by unit (and service) tests.
-<li> Peer review completed (also includes black box testing).
+<li> Peer review completed (also includes manual testing).
 <li> All models, documentation, etc. are updated on the Wiki.
 </ol>
 

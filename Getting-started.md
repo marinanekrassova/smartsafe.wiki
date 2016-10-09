@@ -43,7 +43,6 @@ Now start a client node in a new console window
 
     testrpc
 
-
 ## 2 Geth setup (don't scroll down from here until TBA)
 ### Install geth 
 
@@ -51,10 +50,14 @@ Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Build
 
 ### Run things
 
+Start geth console and log to gethLog (testing)
+It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
+ 
+    geth --datadir ~/dapps/testing/00/ --port 30310 --rpcaddr="0.0.0.0" --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 2>> gethLog
+
 Start geth in one console window:
     
     geth --dev --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
-
 
 Start geth console in another window: 
 
@@ -65,10 +68,6 @@ Start geth console in another window:
 * Linux
 
         geth --dev attach ipc:/tmp/ethereum_dev_mode/safebox
-
-> It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node (assuming that runs using the defaults. Starting your geth with in VM debug mode with profiling and highest logging verbosity level is recommended:  
-geth --datadir ~/dapps/testing/00/ --port 30310 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --vmdebug --verbosity 6 --pprof --pprofport 6110 console 2>> ~/dapp/testint/00/00.log  
-http://ethdocs.org/en/latest/contracts-and-transactions/contracts.html#testing-contracts-and-transactions
 
 Mine some blocks (follow first comment: http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network)
 

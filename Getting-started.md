@@ -50,7 +50,7 @@ Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Build
 
 ### Run things
 
-Start geth console and log to gethLog (testing)
+Start geth console and log to gethLog (testing)  
 It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
  
     geth --datadir ~/dapps/testing/00/ --port 30310 --rpcaddr="0.0.0.0" --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 2>> gethLog

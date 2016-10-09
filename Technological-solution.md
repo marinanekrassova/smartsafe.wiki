@@ -19,7 +19,7 @@ TODO
 (Marina) The biggest open question now is how to encrypt the file so that both author and addressee could decrypt it.
 
 I've come up with the following solution:
-* As we decided earlier, each user will still have a pair of private/public key, which is generated on the first run of client app. The public keys of users are still to be stored in our server.*
+<p><i>As we decided earlier, each user will still have a pair of private/public key, which is generated on the first run of client app. The public keys of users are still to be stored in our server.</i>
 <ol>
 <li>Use symmetric key encryption to encrypt/decrypt the file itself. For each file to be uploaded to Dropbox, we shall generate this key randomly and encrypt the file with this key before uploading. 
 <li>Encrypted file is uploaded to Dropbox, user receives unique link to the uploaded file.

@@ -50,27 +50,18 @@ Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Build
 
 ### Run things
 
-Start geth console and log to gethLog (testing)  
+#### Testing
+Start geth console and log to gethLog 
 It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
  
-    geth --datadir ~/dapps/testing/00/ --port 30310 --rpcaddr="0.0.0.0" --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 2>> gethLog
+    geth --dev --datadir ~/dapps/testing/00/ --port 30310 --rpcaddr="0.0.0.0" --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 --solc ./node_modules/solc/solcjs console 2>> gethLog
 
+#### Pay real money
 Start geth in one console window:
     
     geth --dev --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
 
-Start geth console in another window: 
-
-* Windows
-
-        geth --dev attach ipc:\\.\pipe\safebox
-
-* Linux
-
-        geth --dev attach ipc:/tmp/ethereum_dev_mode/safebox
-
 Mine some blocks (follow first comment: http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network)
-
 
 -------- Haven't gotten things below this line to run yet ---------
 

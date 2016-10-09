@@ -21,9 +21,9 @@ TODO
 I've come up with the following solution:
 <p><i>As we decided earlier, each user will still have a pair of private/public key, which is generated on the first run of client app. The public keys of users are still to be stored in our server.</i>
 <ol>
-<li>Use symmetric key encryption to encrypt/decrypt the file itself. For each file to be uploaded to Dropbox, we shall generate this key randomly and encrypt the file with this key before uploading. 
-<li>Encrypted file is uploaded to Dropbox, user receives unique link to the uploaded file.
-<li>A hash of the encrypted file is calculated locally. Link and hash are combined into one string, encrypted with generated key from step 1 (to be discussed, probably it's not necessary), and pushed to Ethereum. Maybe this information should also contain the current system date/time (TBD).
+<li>Use symmetric key encryption (AES-256-CTR - parallel) to encrypt/decrypt the file itself. For each file to be uploaded to Dropbox, we shall generate this key randomly and encrypt the file with this key before uploading. 
+<li>Encrypted file is uploaded to Dropbox, user receives unique link to the uploaded file. If user has a dropbox directory then move the file there instead of the uploading through the app.
+<li>A SHA256 hash of the encrypted file is calculated locally. Link and hash are combined into one string, encrypted with generated key from step 1 (to be discussed, probably it's not necessary), and pushed to Ethereum. Maybe this information should also contain the current system date/time (TBD).
 <li>After that, this generated key itself is encrypted with file author's public key. The encrypted key, together with the author's user ID and path to Dropbox file, are uploaded to our server. A copy of this information will be stored in file author's local storage (backup in case our REST service is unavailable).
 <li>If the author wants to access his/her file, he or she downloads the file from Dropbox, obtains the encrypted key for that file from our server (or local copy), and decrypts the file **key** with the private user key. Then the decrypted key is used to decrypt the **file** itself.
 <li>If the author wants to share this file with another user, he or she:

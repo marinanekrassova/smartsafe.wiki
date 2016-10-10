@@ -5,7 +5,7 @@ What technological approaches do you intend to use to solve the problem?
 * Running Ethereum’s Go Client to act as a node on the Ethereum blockchain network
 * Standalone Android/NodeJS app that optionally encrypts and decrypts files, interacts
 with the Ethereum client and Dropbox API
-* RESTful web service with clear API for external developers
+* RESTful web service with clear API for third party developers
 
 
 ## Most important interactions
@@ -28,8 +28,8 @@ I've come up with the following solution:
 <li>If the author wants to access his/her file, he or she downloads the file from Dropbox, obtains the encrypted key for that file from our server (or local copy), and decrypts the file **key** with the private user key. Then the decrypted key is used to decrypt the **file** itself.
 <li>If the author wants to share this file with another user, he or she:
 <ul>
-<li>Obtains from server a public key of addressee (as in our initial scheme).
-<li>Obtains from server an encrypted key for the file to be shared and decrypts it with his/her private key.
+<li>Obtains a public key of the addressee from our server (as in our initial scheme).
+<li>Obtains an encrypted key for the file to be shared from our server and decrypts it with his/her private key.
 <li>Encrypts this key again with the public key of addressee.
 <li>Uploads the encrypted key, with addressee ID and link to Dropbox file, to our server. Addressee receives notification about incoming file.
 <li>Addressee gets the link to file and encrypted key. 

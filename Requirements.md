@@ -1,13 +1,13 @@
-<p id="yui_3_17_2_1_1475309263330_148"><b id="yui_3_17_2_1_1475309263330_147">Functional
-requirements</b>. You have
-understood <i>why</i> the system will be built, and for <i>whom</i> it is
-useful. You have explained this in the Wiki. </p><p>
+## Functional Requirements
+<table>
+<tr><th>Req. ID</th><th>Description</th><th>Issue nr.</th></tr>
+<tr><td>FR1</td><td>On the first run of the client app an account should be created for a user</td><td><a href="https://github.com/marinan87/smartsafe/issues/13">#13</a></td></tr>
+<tr><td>FR2</td><td>A file should be encrypted before uploading to Dropbox</td><td><a href="https://github.com/marinan87/smartsafe/issues/1">#1</a></td></tr>
+<tr><td>FR3</td><td>Uploading encrypted file to Dropbox and getting a shareable link</td><td><a href="???">not yet exists</a></td></tr>
+</table>
 
-</p><p id="yui_3_17_2_1_1475309263330_155">You
-understand <i>what</i> is going to be built and have broken the functionality
-down into functional requirements. After reading the requirements, it is
-possible to understand who will be the users of the application and what will
-the system do for these users. </p><p>
+
+TODO: 
 
 At least two of the functional
 requirements are detailed in the selected format (use case, specification,wireframes,

@@ -33,7 +33,7 @@ requirement include the initial architectural choices listing what technologies
 you are going to use in order to complete the project. </p>
 
 * Confidentiality ­­ the app encrypts the files before uploading to Dropbox and the file can
-only be decrypted with the private key that the user holds
+only be decrypted with the private key that the user or recipient holds
 * Integrity ­­ the blockchain guarantees immutability through the use of a consensus
 algorithm (in the case of Ethereum, this is currently Proof Of Work) to verify that the data
 has not changed. If we store the hash of the file on it, the user can be certain it is the

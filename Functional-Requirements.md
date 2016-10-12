@@ -1,4 +1,3 @@
-## Functional Requirements
 <table>
 <tr><th>Req. ID</th><th>Description</th><th>Issue nr.</th></tr>
 <tr><td>FR1</td><td>On the first run of the client app an account should be created for a user</td><td><a href="https://github.com/marinan87/smartsafe/issues/13">#13</a></td></tr>

@@ -15,3 +15,5 @@ has not changed. If we store the hash of the file on it, the user can be certain
 same file they uploaded previously.
 * Operability ­ the application needs to be lightweight and incur minimal download/upload
 delay (see issues #10 and #19).
+* Usability  User should have to create only one user account to use an application. He shouldn't have to create accounts for all systems, that are used by application (eg. Ethereum, Dropbox). 
+* Integrity  All operations with uploaded files like sharing should be traceable.

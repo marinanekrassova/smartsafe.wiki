@@ -1,6 +1,4 @@
-<p><b>Non-functional
-requirements</b>. You have
-listed the most important non-functional requirements. There is at least five <i>measurable</i>
+You have listed the most important non-functional requirements. There is at least five <i>measurable</i>
 non-functional requirements present. You have noted the requirements down in
 the Wiki. Reading the requirements, it is possible to understand how you are
 going to measure whether the system satisfies a given requirement. </p><p>

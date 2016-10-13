@@ -19,7 +19,7 @@ delay</td><td>
 <a href="https://github.com/marinan87/smartsafe/issues/10">#10</a>,
 <a href="https://github.com/marinan87/smartsafe/issues/19">#19</a>
 </td></tr>
-<tr><td>NFR4</td><td>Usability</td><td>User should have to create only one user account to use an application. He shouldn't have to create accounts for all systems, that are used by application (eg. Ethereum, Dropbox).</td><td>
+<tr><td>NFR4</td><td>Usability</td><td>User should have to create only one account to use an application. He shouldn't have to create accounts for all systems, that are used by application (eg. Ethereum, Dropbox).</td><td>
 <a href="https://github.com/marinan87/smartsafe/issues/13">#13</a>
 </td></tr>
 <tr><td>NFR5</td><td>Non-repudiation</td><td>All operations and transactions with uploaded files should be traceable.</td><td>

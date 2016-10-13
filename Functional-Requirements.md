@@ -15,4 +15,8 @@
 <tr><td>FR7</td><td>Sending to and getting metadata from the blockchain</td><td><a href="https://github.com/marinan87/smartsafe/issues/26">#26</a>,<a href="https://github.com/marinan87/smartsafe/issues/24">#24</a>,<a href="https://github.com/marinan87/smartsafe/issues/23">#23</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a>,<a href="https://github.com/marinan87/smartsafe/issues/42">#42</a></td></tr>
 </table>
 
+FR1:
 ![registration of a new user](https://cloud.githubusercontent.com/assets/11898033/19360458/5b845aec-9187-11e6-9f09-136b73104c91.jpg)
+
+FR5:
+![sharing a link with another user](https://cloud.githubusercontent.com/assets/11898033/19360491/86a8b3da-9187-11e6-8610-15ea17b8cc89.jpg)

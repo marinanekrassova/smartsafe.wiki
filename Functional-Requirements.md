@@ -12,5 +12,5 @@
 
 <tr><td>FR6</td><td>Information about the users is stored so that accessing of the files and sharing them does not need to happen outside of the app</td><td><a href="https://github.com/marinan87/smartsafe/issues/5">#5</a>,<a href="https://github.com/marinan87/smartsafe/issues/6">#6</a>,<a href="https://github.com/marinan87/smartsafe/issues/7">#7</a>,<a href="https://github.com/marinan87/smartsafe/issues/3">#3</a>,<a href="https://github.com/marinan87/smartsafe/issues/2">#2</a></td></tr>
 
-<tr><td>FR7</td><td>Sending and getting metadata from the blockchain</td><td><a href="https://github.com/marinan87/smartsafe/issues/26">#26</a>,<a href="https://github.com/marinan87/smartsafe/issues/24">#24</a>,<a href="https://github.com/marinan87/smartsafe/issues/23">#23</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a>,<a href="https://github.com/marinan87/smartsafe/issues/42">#42</a></td></tr>
+<tr><td>FR7</td><td>Sending to and getting metadata from the blockchain</td><td><a href="https://github.com/marinan87/smartsafe/issues/26">#26</a>,<a href="https://github.com/marinan87/smartsafe/issues/24">#24</a>,<a href="https://github.com/marinan87/smartsafe/issues/23">#23</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a>,<a href="https://github.com/marinan87/smartsafe/issues/42">#42</a></td></tr>
 </table>

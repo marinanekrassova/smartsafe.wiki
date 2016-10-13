@@ -8,7 +8,7 @@
 
 <tr><td>FR4</td><td>Removing the (encrypted) file from Dropbox and/or unsharing it [iteration 3]</td><td><a href="https://github.com/marinan87/smartsafe/issues/34">#34</a>, <a href="https://github.com/marinan87/smartsafe/issues/42">#42</a>,<a href="https://github.com/marinan87/smartsafe/issues/43">#43</a></td></tr>
 
-<tr><td>FR5</td><td>**Notifying the user of a file being shared**</td><td><a href="https://github.com/marinan87/smartsafe/issues/18">#18</a>,<a href="https://github.com/marinan87/smartsafe/issues/19">#19</a>,<a href="https://github.com/marinan87/smartsafe/issues/10">#10</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a>,<a href="https://github.com/marinan87/smartsafe/issues/42">#42</a></td></tr>
+<tr><td>FR5</td><td>**Notifying the user of a file being shared**</td><td><a href="https://github.com/marinan87/smartsafe/issues/18">**#18**</a>,<a href="https://github.com/marinan87/smartsafe/issues/19">#19</a>,<a href="https://github.com/marinan87/smartsafe/issues/10">#10</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a>,<a href="https://github.com/marinan87/smartsafe/issues/42">#42</a></td></tr>
 
 <tr><td>FR6</td><td>Information about the users is stored so that accessing of the files and sharing them does not need to happen outside of the app</td><td><a href="https://github.com/marinan87/smartsafe/issues/5">#5</a>,<a href="https://github.com/marinan87/smartsafe/issues/6">#6</a>,<a href="https://github.com/marinan87/smartsafe/issues/7">#7</a>,<a href="https://github.com/marinan87/smartsafe/issues/3">#3</a>,<a href="https://github.com/marinan87/smartsafe/issues/2">#2</a></td></tr>
 

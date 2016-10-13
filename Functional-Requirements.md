@@ -1,5 +1,5 @@
 <table>
-<tr><th>Req. ID</th><th>Description</th><th>Issue nr.</th></tr>
+<tr><th>Req. ID</th><th>Description</th><th>Issue no.</th></tr>
 <tr><td>FR1</td><td>**Creating an account, required keys for the user on running the app the first time**</td><td><a href="https://github.com/marinan87/smartsafe/issues/13">**#13**</a>,<a href="https://github.com/marinan87/smartsafe/issues/15">#15</a>,<a href="https://github.com/marinan87/smartsafe/issues/16">#16</a>,<a href="https://github.com/marinan87/smartsafe/issues/35">#35</a></td></tr>
 
 <tr><td>FR2</td><td>Encryption and decryption the file with user's keys</td><td><a href="https://github.com/marinan87/smartsafe/issues/1">#1</a>,<a href="https://github.com/marinan87/smartsafe/issues/20">#20</a></td></tr>

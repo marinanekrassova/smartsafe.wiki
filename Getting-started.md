@@ -24,24 +24,20 @@ _Another possible reason: some file/folder in node_modules has owner screwed up.
 [Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create)
 
 ## 1 Testing env setup
-### Install testrpc (client for testing) & truffle (smart contract testing)
-For testrpc you’ll need Python and pip. For Truffle, solc:
-
-    apt get solc
+### Install testrpc & truffle
+For testrpc you’ll need Python and pip.
 
     npm install -g ethereumjs-testrpc
-https://github.com/ethereumjs/testrpc
 
+#### Optional (for contract tests)
+
+    apt get solc # for truffle
     npm install -g truffle
-https://github.com/consensys/truffle
+    npm install -g solium
 
-### Run them
-
-Now start a client node in a new console window
+### Run testrpc
 
     ./testrpc.sh
-    ./client.sh
-    ./server.sh
 
 ## 2 Geth setup (don't scroll down from here until TBA)
 ### Install geth 

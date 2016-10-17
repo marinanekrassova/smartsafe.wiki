@@ -61,7 +61,7 @@ Start geth console and log to gethLog
 ### Mine some blocks 
 First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network
 
-## Run safebox client and server
+## Run app client and server
 
 #### Linux
 

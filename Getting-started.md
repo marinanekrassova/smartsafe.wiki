@@ -39,38 +39,37 @@ For testrpc you’ll need Python and pip.
 
     ./testrpc.sh
 
-## 2 Geth setup (don't scroll down from here until TBA)
-### Install geth 
+## 2 Geth setup
+
+### Install Geth 
 
 Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
-### Run things
+### Run Geth
 
-#### Testing
+#### Testing node
 Start geth console and log to gethLog 
-It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
  
     geth --dev --datadir ~/dapps/testing/00/ --port 30310 --rpcaddr="0.0.0.0" --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 --solc ./node_modules/solc/solcjs console 2>> gethLog
 
-#### Pay real money
+> It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
+
+#### Live running node (TODO)
 Start geth in one console window:
     
-    geth --dev --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
+    geth --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
 
-Mine some blocks (follow first comment: http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network)
+### Mine some blocks 
+First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network
 
--------- Haven't gotten things below this line to run yet ---------
+## Run safebox client and server
 
-Run safebox client and server in separate console windows:
-    
 #### Linux
 
     ./server.sh     # run server
-
     ./client.sh     # run client
 
 #### Windows
 
     npm run-script startServer     # run server
-
     npm start                      # run client

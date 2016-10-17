@@ -45,7 +45,7 @@ For testrpc you’ll need Python and pip.
 
 Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
-### Run Geth
+### Run Geth (TODO)
 
 #### Testing node
 Start geth console and log to gethLog 
@@ -54,7 +54,7 @@ Start geth console and log to gethLog
 
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
-#### Live running node (TODO)
+#### Live running node
 Start geth in one console window:
     
     geth --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs

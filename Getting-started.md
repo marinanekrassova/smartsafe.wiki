@@ -23,7 +23,7 @@ _Another possible reason: some file/folder in node_modules has owner screwed up.
 
 [Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create)
 
-## 1 Testing env setup
+## 1 Testing env setup (Linux only)
 ### Install testrpc & truffle
 For testrpc you’ll need Python and pip.
 

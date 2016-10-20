@@ -1,12 +1,15 @@
-TODO: 
+## Foreword
 
-What technological approaches do you intend to use to solve the problem?
+What technological approaches do we intend to use to solve the problem?
 
 * Running Ethereum’s Go Client to act as a node on the Ethereum blockchain network
 * Standalone Android/NodeJS app that optionally encrypts and decrypts files, interacts
 with the Ethereum client and Dropbox API
 * RESTful web service with clear API for third party developers
 
+## Documentation
+
+All project-related UML diagrams will be collected into a single Visual Paradigm project file. The file can be found here: [Smartsafe.vpp](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Forms/AllItems.aspx)
 
 ## Most important interactions
 
@@ -43,6 +46,7 @@ TODO
 
 ## High-level architecture of RESTful web service
 ![component diagram](https://cloud.githubusercontent.com/assets/22557661/19569264/c986ca7c-96fd-11e6-8dae-358454c08e69.jpg)
+For viewing the full size image, please click this <a href="https://cloud.githubusercontent.com/assets/22557661/19569264/c986ca7c-96fd-11e6-8dae-358454c08e69.jpg">link</a>.
 
 ## Papers and articles
 These papers will give us information on how to best build a decentralized system that is both

@@ -1,4 +1,4 @@
-## Foreword
+## A few words on technology used
 
 What technological approaches do we intend to use to solve the problem?
 
@@ -9,7 +9,7 @@ with the Ethereum client and Dropbox API
 
 ## Documentation
 
-All project-related UML diagrams will be collected into a single Visual Paradigm project file. The file can be found here: [Smartsafe.vpp](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Forms/AllItems.aspx)
+All project-related UML diagrams will be collected into a single Visual Paradigm project file. The file can be found here: [Smartsafe.vpp](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Smartsafe.vpp). Other project-related documentation is stored on [SharePoint](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Forms/AllItems.aspx).
 
 ## Most important interactions
 

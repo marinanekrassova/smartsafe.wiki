@@ -57,6 +57,7 @@ implementing our project.
 * https://storj.io/metadisk.pdf
 
 ## List of development tools
+* [Node.js](https://nodejs.org/)
 * [Geth](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum)
 * [npm](https://www.npmjs.com/)
 * [Electron](http://electron.atom.io/)

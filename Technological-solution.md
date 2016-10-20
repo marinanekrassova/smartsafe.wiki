@@ -42,7 +42,7 @@ I've come up with the following solution:
 TODO
 
 ## High-level architecture of RESTful web service
-TODO
+![component diagram](https://cloud.githubusercontent.com/assets/22557661/19569264/c986ca7c-96fd-11e6-8dae-358454c08e69.jpg)
 
 ## Papers and articles
 These papers will give us information on how to best build a decentralized system that is both

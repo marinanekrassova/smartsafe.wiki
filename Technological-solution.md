@@ -65,4 +65,5 @@ implementing our project.
 * Git (hosted at [GitHub](https://github.com))
 * TODO: DBMS
 * [Sparx Enterprise Architect](http://www.sparxsystems.com.au/) + [draw.io](www.draw.io)
+* [Visual Paradigm Community Edition](https://www.visual-paradigm.com/download/community.jsp)
 * ...

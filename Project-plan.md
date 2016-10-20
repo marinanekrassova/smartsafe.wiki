@@ -10,7 +10,7 @@ Everyone is a developer and each has the responsibility to write code, perform b
 There's no project manager/team lead, all major design problems are settled in group chat or during recurring meetings.
 
 ## Communication means
-Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar. Links to collaboration tools can be found on the [Useful links](https://github.com/marinan87/smartsafe/wiki/Useful-links) Wiki page.
+Thursday evenings and Saturday are reserved for collaborative work, if needed. Fleep chat is in use for communication purposes plus we have exchanged our phone numbers for urgent cases. A private group Smartsafe is created in TUT Outlook and each team member has shared his/her availability calendar. Project documentation (UML diagrams, submissions, presentation slides) are stored on SharePoint. Links to collaboration tools can be found on the [Useful links](https://github.com/marinan87/smartsafe/wiki/Useful-links) Wiki page.
 
 ## Work process
 
@@ -24,10 +24,10 @@ Thursday evenings and Saturday are reserved for collaborative work, if needed. F
 </p>
 
 ### When do we consider something ready to be published to the target group for review?
-First results are meant to be ready for demonstration to primary clients near the end of iteration 2. Final application will be ready for demonstration to target group at the end of iteration 3. See [Milestones] (https://github.com/marinan87/smartsafe/milestones) page.
+We plan to build a working prototype as early as possible. First results are meant to be ready for demonstration to primary clients near the end of iteration 2. Final application will be ready for demonstration to the target group at the end of iteration 3. See [Milestones] (https://github.com/marinan87/smartsafe/milestones) page.
  
 ### How do we gather feedback from the end users?
-<p>We will work in close collaboration with our primary clients and demonstrate them intermediate results as early as possible. We strive to work in an agile way and are ready to accommodate the requirements as soon as we recognize the need for it. Final feedback will be received via the SurveyMonkey questionnaire.</p>
+We will work in close collaboration with our primary clients and demonstrate them intermediate results as early as possible. We strive to work in an agile way and are ready to accommodate the requirements as soon as we recognize the need for it. Managing requirements will be organized using this tool: [requirements-bazaar.org] (https://requirements-bazaar.org). Final feedback will be received via the SurveyMonkey questionnaire.
 
 ### What is the definition of DONE on a task?
 <ol>
@@ -40,6 +40,7 @@ First results are meant to be ready for demonstration to primary clients near th
 <li> Peer review completed (also includes manual testing).
 <li> All models, documentation, etc. are updated on the Wiki.
 </ol>
+Note that besides this formal definition of DONE for us, developers, there is also more broader notion of Accepted. Each task that deals with the implementation of some functionality is considered Accepted after it has been approved by someone from our primary clients' representative.
 
 ### Which channels are we going to use to market your solution? 
-Our supervisor, Alexander Norta, has kindly offered some potential customers using his own contacts. We are also going to present our project via [Reddit](http://www.reddit.com) and [Habrahabr](http://habrahabr.ru).
+Our supervisor, Alexander Norta, has kindly offered some potential customers using his own contacts. We are also going to present our project via [Reddit](http://www.reddit.com) and [Habrahabr](http://habrahabr.ru). 

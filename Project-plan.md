@@ -24,10 +24,10 @@ Thursday evenings and Saturday are reserved for collaborative work, if needed. F
 </p>
 
 ### When do we consider something ready to be published to the target group for review?
-First results are meant to be ready for demonstration to test users (volunteers among other students) at the end of iteration 2. Final application will be ready for demonstration to target group at the end of iteration 3. See [Milestones] (https://github.com/marinan87/smartsafe/milestones) page.
+First results are meant to be ready for demonstration to primary clients near the end of iteration 2. Final application will be ready for demonstration to target group at the end of iteration 3. See [Milestones] (https://github.com/marinan87/smartsafe/milestones) page.
  
 ### How do we gather feedback from the end users?
-<p>Through the SurveyMonkey questionnaire.</p>
+<p>We will work in close collaboration with our primary clients and demonstrate them intermediate results as early as possible. We strive to work in an agile way and are ready to accommodate the requirements as soon as we recognize the need for it. Final feedback will be received via the SurveyMonkey questionnaire.</p>
 
 ### What is the definition of DONE on a task?
 <ol>

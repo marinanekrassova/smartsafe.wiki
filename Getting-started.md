@@ -84,7 +84,16 @@ First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a
 
 ## Preparations
 
-Install latest version of Eclipse IDE for Java EE Developers ([Neon](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/neon1a))
+_If you don't have JDK 8 installed, please do it before executing the following steps._
+
+Download latest version of Eclipse IDE for Java EE Developers ([Neon](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/neon1a)) and unpack it to the folder of your choice (f.e. C:\eclipse).
+
+Run eclipse.exe (located inside C:\eclipse) and point to the new workspace location (f.e. C:\smartsafe-rest\wks-trunk). Check "Use this as the default and do not ask again". Press OK.
+
+Close the Welcome screen.
+
+From the upper menu select Help - Eclipse Marketplace... Search for Spring Tool Suite plug-in. Install Sprint Tool Suite (STS) for Eclipse 3.8.2.RELEASE.
+
 
 
 

@@ -113,6 +113,21 @@ Press Browse... and navigate to the server folder inside local project's Git rep
 
 ![mavenprojects2](https://cloud.githubusercontent.com/assets/22557661/19595689/bcc7d8da-9793-11e6-9f8c-55f96b2b17d1.png)
 
+Uncheck the root pom.xml:
 
+![mavenprojects3](https://cloud.githubusercontent.com/assets/22557661/19595837/6dbab2b6-9794-11e6-9b76-2fed978825cd.png)
+
+Press Finish and wait until import completion. In the right lower corner you may observe the progress of Building workspace operation.
+
+Add Problems view to the current perspective: Window - Show View - Other... - Problems. Make sure that projects have been compiled without errors.  
 
 ## Run test application
+
+Press Ctrl + Shift + T to view Open Type dialog. Type "Appication" and select the one that resides in the helloworld package.
+
+![application](https://cloud.githubusercontent.com/assets/22557661/19596008/2e1bd4ea-9795-11e6-950e-9e84b2ea594a.png)
+
+
+# Database installation
+
+TODO: write

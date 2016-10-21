@@ -15,17 +15,11 @@ For viewing the full size image, please click this <a href="https://cloud.github
 
 All project-related UML diagrams will be collected into a single Visual Paradigm project file. The file can be found here: [Smartsafe.vpp](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Smartsafe.vpp). Other project-related documentation is stored on [SharePoint](https://livettu.sharepoint.com/sites/safebox/Shared%20Documents/Forms/AllItems.aspx).
 
-## Most important interactions
+## Sharing process mechanics
 
-###  Registration of a new user
-https://drive.google.com/file/d/0ByafvCFPJdLOVklTX3hxb241VDQ/view?usp=sharing
-![scenario- registration of a new user](https://cloud.githubusercontent.com/assets/22557661/19215640/e553eb6e-8dab-11e6-91dd-1ad750947f48.png)
+The biggest question is how to encrypt the file so that both author and addressee could decrypt it.
 
-### Uploading and sharing the file
-TODO
-(Marina) The biggest open question now is how to encrypt the file so that both author and addressee could decrypt it.
-
-I've come up with the following solution:
+One of the possible solutions:
 <p><i>As we decided earlier, each user will still have a pair of private/public key, which is generated on the first run of client app. The public keys of users are still to be stored in our server.</i>
 <ol>
 <li>Use symmetric key encryption (AES-256-CTR - parallel) to encrypt/decrypt the file itself. For each file to be uploaded to Dropbox, we shall generate this key randomly and encrypt the file with this key before uploading. 
@@ -44,9 +38,7 @@ I've come up with the following solution:
 <li>Addressee decrypts the file **key** with his/her private key, and then decrypts the file itself.
 </ul>
 </ol>
-
-### Receiving the file
-TODO
+![sharing a link with another user](https://cloud.githubusercontent.com/assets/11898033/19360491/86a8b3da-9187-11e6-8610-15ea17b8cc89.jpg)
 
 ## Papers and articles
 These papers will give us information on how to best build a decentralized system that is both

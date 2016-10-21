@@ -123,9 +123,19 @@ Add Problems view to the current perspective: Window - Show View - Other... - Pr
 
 ## Run test application
 
-Press Ctrl + Shift + T to view Open Type dialog. Type "Appication" and select the one that resides in the helloworld package.
+Press Ctrl + Shift + T to view Open Type dialog. Type "Appication" and select the one that resides in the 'helloworld' package.
 
 ![application](https://cloud.githubusercontent.com/assets/22557661/19596008/2e1bd4ea-9795-11e6-950e-9e84b2ea594a.png)
+
+In the opened Application.java source code editor, right click anywhere and choose Run As - Spring Boot App.
+If everything went correctly, you should see in Console output the following lines:
+
+    2016-10-21 14:49:27.874  INFO 8180 --- [           main] s.b.c.e.t.TomcatEmbeddedServletContainer : Tomcat started on port(s): 8080 (http)
+    2016-10-21 14:49:27.878  INFO 8180 --- [           main] helloworld.Application                   : Started Application in 2.413 seconds (JVM running for 2.823)
+
+Open your browser and navigate to this [page](http://localhost:8080/greeting?name=User). Check that the output is:
+
+    {"id":1,"content":"Hello, User!"}
 
 
 # Database installation

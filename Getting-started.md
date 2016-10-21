@@ -105,5 +105,14 @@ In the Project Explorer (left sidebar) right-click anywhere and choose Import - 
 
 ![](https://cloud.githubusercontent.com/assets/22557661/19594683/df1fb3c6-978e-11e6-8468-5373673eacbd.png)
 
+Choose Maven -> Existing Maven Projects
+
+![](https://cloud.githubusercontent.com/assets/22557661/19595592/4d06c0f6-9793-11e6-88e6-2bd9b6bc5d73.png)
+
+Press Browse... and navigate to the server folder inside local project's Git repo. You should see something similar:
+
+![mavenprojects2](https://cloud.githubusercontent.com/assets/22557661/19595689/bcc7d8da-9793-11e6-9f8c-55f96b2b17d1.png)
+
+
 
 ## Run test application

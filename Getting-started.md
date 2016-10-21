@@ -1,3 +1,9 @@
+<br>
+<br>
+**TODO: may be we can setup the development environment in a virtual machine and distribute the image?**
+<br>
+<br>
+
 # Clone repo
 
     git clone https://github.com/marinan87/smartsafe.git

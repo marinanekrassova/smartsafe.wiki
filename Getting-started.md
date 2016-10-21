@@ -29,7 +29,7 @@ _Another possible reason: some file/folder in node_modules has owner screwed up.
 
 [Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create)
 
-## 1 Testing env setup (Linux only)
+## 1. Testing env setup (Linux only)
 ### Install testrpc & truffle
 For testrpc you’ll need Python and pip.
 
@@ -45,7 +45,7 @@ For testrpc you’ll need Python and pip.
 
     ./testrpc.sh
 
-## 2 Geth setup
+## 2. Geth setup
 
 ### Install Geth 
 
@@ -84,20 +84,26 @@ First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a
 
 ## Preparations
 
-_If you don't have JDK 8 installed, please do it before executing the following steps._
+_If you haven't yet installed JDK 8, please do it before executing the following steps. It is also assumed that you checked out project's Git repo._ 
 
+### Maven
+[Download](https://maven.apache.org/download.cgi) and [install](https://maven.apache.org/install.html) latest version of Maven.
+
+### Eclipse 
 Download latest version of Eclipse IDE for Java EE Developers ([Neon](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/neon1a)) and unpack it to the folder of your choice (f.e. C:\eclipse).
 
 Run eclipse.exe (located inside C:\eclipse) and point to the new workspace location (f.e. C:\smartsafe-rest\wks-trunk). Check "Use this as the default and do not ask again". Press OK.
 
 Close the Welcome screen.
 
-From the upper menu select Help - Eclipse Marketplace... Search for Spring Tool Suite plug-in. Install Sprint Tool Suite (STS) for Eclipse 3.8.2.RELEASE.
-
-
+From the upper menu select Help - Eclipse Marketplace... Search for Spring Tool Suite plug-in. Install Spring Tool Suite (STS) for Eclipse 3.8.2.RELEASE. On the Confirm Selected Features screen leave all the options selected. Accept the agreement and wait until installation completion. Restart the Eclipse. Close the STS welcome screen.
 
 
 ## Import projects
+
+In the Project Explorer (left sidebar) right-click anywhere and choose Import - Import...
+
+![](https://cloud.githubusercontent.com/assets/22557661/19594683/df1fb3c6-978e-11e6-8468-5373673eacbd.png)
 
 
 ## Run test application

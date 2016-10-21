@@ -72,3 +72,17 @@ First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a
 
     npm run-script startServer     # run server
     npm start                      # run client
+
+
+# Server (REST)
+
+## Preparations
+
+Install latest version of Eclipse IDE for Java EE Developers ([Neon](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/neon1a))
+
+
+
+## Import projects
+
+
+## Run test application

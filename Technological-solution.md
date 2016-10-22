@@ -58,7 +58,7 @@ implementing our project.
 * [Eclipse Mars II](http://www.eclipse.org/downloads/packages/release/Mars/2) (+plugins: Spring Tools Suite, M2E, EGit)
 * [Apache Tomcat 7](https://tomcat.apache.org/download-70.cgi)
 * [Apache Maven 3](https://maven.apache.org/download.cgi)
-* [SoapUI](https://www.soapui.org) or [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)
+* [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)
 * Git (hosted at [GitHub](https://github.com))
 * TODO: DBMS
 * [Visual Paradigm Community Edition](https://www.visual-paradigm.com/download/community.jsp) + [draw.io](www.draw.io)

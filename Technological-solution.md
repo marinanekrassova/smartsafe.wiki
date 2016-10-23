@@ -63,3 +63,18 @@ implementing our project.
 * TODO: DBMS
 * [Visual Paradigm Community Edition](https://www.visual-paradigm.com/download/community.jsp) + [draw.io](www.draw.io)
 * ...
+
+## DBMS selection for prototype
+
+The scope of the search for DBMS suitable to prepare a quick prototype was limited to only products distributed for free and supporting connectivity through JDBC. Based on these criteria, the following alternatives were considered:
+
+| DBMS | Relational? | Embedded / lightweight? | ORM support | Ease of setup |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| MySQL  | ...  | ... | ... | ... |
+| PostgreSQL  | ...  | ... | ... | ... |
+| SQLite  | ...  | ... | ... | ... |
+| HSQLDB  | ...  | ... | ... | ... |
+| Derby (JavaDB)  | ...  | ... | ... | ... |
+| Neo4J  | ...  | ... | ... | ... |
+| Cassandra  | ...  | ... | ... | ... |
+| Redis  | ...  | ... | ... | ... |

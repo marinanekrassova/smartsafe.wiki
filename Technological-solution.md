@@ -40,7 +40,8 @@ One of the possible solutions:
 </ol>
 ![sharing a link with another user](https://cloud.githubusercontent.com/assets/11898033/19360491/86a8b3da-9187-11e6-8610-15ea17b8cc89.jpg)
 
-The logical model that supports persisting of necessary entities in DB looks as follows:
+### ER model
+The logical model that supports persisting of necessary entities according to the above described process looks as follows:
 ![entity relationship diagram](https://cloud.githubusercontent.com/assets/22557661/19662603/e5efd53c-9a40-11e6-9ed8-cde9dc4bfa7e.jpg)
 
 ## Papers and articles

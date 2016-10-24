@@ -66,7 +66,7 @@ implementing our project.
 
 ## DBMS selection for prototype
 
-The scope of the search for DBMS suitable to prepare a quick prototype was limited to only products distributed for free and supporting connectivity through JDBC. Based on these criteria, the following alternatives were considered:
+The scope of the search for DBMS suitable to prepare a quick prototype was limited to only products distributed for free and supporting connectivity through JDBC. With the exception of HSQLDB and Derby, we only considered DBMS systems that are within the top 25 most popular according to [this](http://db-engines.com/en/ranking) ranking.  Based on these criteria, the following alternatives were considered:
 
 | DBMS | Relational? | Embedded / lightweight? | ORM support | Ease of setup |
 | ------------- | ------------- | ------------- | ------------- | ------------- |

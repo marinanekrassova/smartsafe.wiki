@@ -60,9 +60,8 @@ implementing our project.
 * [Apache Maven 3](https://maven.apache.org/download.cgi)
 * [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)
 * Git (hosted at [GitHub](https://github.com))
-* TODO: DBMS
 * [Visual Paradigm Community Edition](https://www.visual-paradigm.com/download/community.jsp) + [draw.io](www.draw.io)
-* ...
+* DBMS (see below)
 
 ## DBMS selection for prototype
 
@@ -78,3 +77,5 @@ The scope of the search for DBMS suitable to prepare a quick prototype was limit
 | Neo4J  | ![no](https://cloud.githubusercontent.com/assets/22557661/19650680/ce6d9d50-9a12-11e6-9392-51edcc6f6563.png)  | ![yes](https://cloud.githubusercontent.com/assets/22557661/19650678/cb723fc0-9a12-11e6-80f0-2e4687977945.png) (supports both embedded and server modes) | N/A | ![yes](https://cloud.githubusercontent.com/assets/22557661/19650678/cb723fc0-9a12-11e6-80f0-2e4687977945.png) |
 | Cassandra  | ![no](https://cloud.githubusercontent.com/assets/22557661/19650680/ce6d9d50-9a12-11e6-9392-51edcc6f6563.png)  | ![no](https://cloud.githubusercontent.com/assets/22557661/19650680/ce6d9d50-9a12-11e6-9392-51edcc6f6563.png) | N/A | ![yes](https://cloud.githubusercontent.com/assets/22557661/19650678/cb723fc0-9a12-11e6-80f0-2e4687977945.png)  |
 | Redis  | ![no](https://cloud.githubusercontent.com/assets/22557661/19650680/ce6d9d50-9a12-11e6-9392-51edcc6f6563.png)  | ![no](https://cloud.githubusercontent.com/assets/22557661/19650680/ce6d9d50-9a12-11e6-9392-51edcc6f6563.png) (support for embedded mode discontinued) | N/A | ![no](https://cloud.githubusercontent.com/assets/22557661/19650680/ce6d9d50-9a12-11e6-9392-51edcc6f6563.png) |
+
+After long consideration, the final choice was made for HSQLDB due to relative easiness of setup with Spring Boot and Hibernate, availability of the large number of tutorials as well as the built-in GUI tool for database management. Compared with SQLite, it has considerably better support for concurrency, and compared with Derby it seems to be more easy to migrate later from HSQLDB to DBMS that will be used in production. 

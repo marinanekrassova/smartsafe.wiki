@@ -138,6 +138,10 @@ Open your browser and navigate to this [page](http://localhost:8080/greeting?nam
     {"id":1,"content":"Hello, User!"}
 
 
-# Database installation
+# Database setup
 
-TODO: write
+For prototyping purposes we use HSQLDB as a DBMS. You don't need to install the DBMS separately, it is already provided via Maven dependencies for smartsafe-rest-dao module.
+
+Here are described the steps you need to perform manually in order to import DB schema. The schema itself can be downloaded here.
+
+TODO:...

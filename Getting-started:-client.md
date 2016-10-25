@@ -1,1 +1,68 @@
-..
+## Install 
+
+    cd smartsafe/client
+    npm install
+
+There is dependency `scrypt`, which uses `node-gyp` to build itself. If you run into errors during initial `npm install`, try to install `node-gyp` following instructions [here](https://github.com/nodejs/node-gyp).
+
+_In Windows environment with VS Update 3 installed `npm` might be pointing to wrong version of `node-gyp`, see SO answer at https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3_
+
+_If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)_
+
+_Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership. **There are times when you do not want to change ownership** of the default directory that npm uses (i.e. /usr)_ https://docs.npmjs.com/getting-started/fixing-npm-permissions
+
+## Set up Dropbox config
+
+    cp dropbox-auth.json.example dropbox-auth.json
+
+[Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create)
+
+## 1. Testing env setup (Linux only)
+### Install testrpc & truffle
+For testrpc you’ll need Python and pip.
+
+    npm install -g ethereumjs-testrpc
+
+#### Optional (for contract tests)
+
+    apt get solc # for truffle
+    npm install -g truffle
+    npm install -g solium
+
+### Run testrpc
+
+    ./testrpc.sh
+
+## 2. Geth setup
+
+### Install Geth 
+
+Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
+
+### Run Geth (TODO)
+
+#### Testing node
+Start geth console and log to gethLog 
+ 
+    geth --dev --datadir ~/dapps/testing/00/ --port 30310 --rpcaddr="0.0.0.0" --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 --solc ./node_modules/solc/solcjs console 2>> gethLog
+
+> It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
+
+#### Live running node
+
+    geth --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
+
+### Mine some blocks 
+First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network
+
+## Run app client and server
+
+#### Linux
+
+    ./server.sh     # run server
+    ./client.sh     # run client
+
+#### Windows
+
+    npm run-script startServer     # run server
+    npm start                      # run client

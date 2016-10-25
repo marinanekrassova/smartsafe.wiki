@@ -8,4 +8,4 @@ After that proceed to the following pages for further instructions on how to set
 * [Server](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server)
 * [Server - DB](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server:-database)
 
-TODO: automate this process (scripts? VM?) 
+This process may be later (partly) automated, see the corresponding [ticket](https://github.com/marinan87/smartsafe/issues/51).

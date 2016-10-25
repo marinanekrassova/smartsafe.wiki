@@ -11,3 +11,21 @@ In the Project Explorer (left sidebar) expand the tree under `snartsafe-rest-dao
 In the opened dialog, select **Server - org.hsqldb**.
 
 ![dbms_server](https://cloud.githubusercontent.com/assets/22557661/19680184/6335213e-9aad-11e6-8086-edba8f5cf681.png)
+
+In the Console view, you should now see something like this:
+
+    [Server@5451c3a8]: [Thread[main,5,main]]: checkRunning(false) entered
+    [Server@5451c3a8]: [Thread[main,5,main]]: checkRunning(false) exited
+    [Server@5451c3a8]: Startup sequence initiated from main() method
+    [Server@5451c3a8]: Loaded properties from [C:\Users\Marina\git\smartsafe\server\smartsafe-rest-dao\server.properties]
+    [Server@5451c3a8]: Initiating startup sequence...
+    [Server@5451c3a8]: Server socket opened successfully in 5 ms.
+    [Server@5451c3a8]: Database [index=0, id=0, db=file:test, alias=] opened sucessfully in 119 ms.
+    [Server@5451c3a8]: Startup sequence completed in 125 ms.
+    [Server@5451c3a8]: 2016-10-25 12:39:18.596 HSQLDB server 1.8.0 is online
+    [Server@5451c3a8]: To close normally, connect and execute SHUTDOWN SQL
+    [Server@5451c3a8]: From command line, use [Ctrl]+[C] to abort abruptly
+
+Note that on the subsequent runs you may use shorter procedure. Each run configuration is remembered and can be invoked from the toolbar:
+
+![runconfiguration](https://cloud.githubusercontent.com/assets/22557661/19681031/922031b6-9ab0-11e6-8438-dcfe66ab30fa.png)

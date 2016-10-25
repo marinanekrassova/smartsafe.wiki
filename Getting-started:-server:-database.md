@@ -29,3 +29,11 @@ In the Console view, you should now see something like this:
 Note that on the subsequent runs you may use shorter procedure. Each run configuration is remembered and can be invoked from the toolbar:
 
 ![runconfiguration](https://cloud.githubusercontent.com/assets/22557661/19681031/922031b6-9ab0-11e6-8438-dcfe66ab30fa.png)
+
+## Start Database manager
+
+Again, start with right-clicking on the dependency hsqldb-1.8.0.10.jar and choosing **Run As** - **Java application**, but this time select **DatabaseManager - org.hsqldb.util** in the opened dialog. 
+
+You should now see Connect dialog of HSQL Database manager. Select **HSQL Database Engine Server** as Type and press OK.
+
+![connect](https://cloud.githubusercontent.com/assets/22557661/19681644/e83b818e-9ab2-11e6-849c-3d561c86e8c1.png)

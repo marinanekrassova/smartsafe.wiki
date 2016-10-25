@@ -44,7 +44,7 @@ Choose File - Open Script...  and navigate to the repository folder that contain
 
 If everything went fine you should now see something like that:
 
-TODO
+![executed](https://cloud.githubusercontent.com/assets/22557661/19683160/cdc52178-9ab9-11e6-981b-f225369d03e8.png)
 
 You may now close Database Manager (File - Exit).
 

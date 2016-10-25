@@ -59,9 +59,9 @@ Supervisor objected to our solution of using "age-old" technologies (REST) when 
 
 * some of the grading criteria for the 1st iteration are considered as not met (3 points out of 15 are lost)
 * we managed to regain some points
-* we need to contact potential clients ASAP (**TODO: action point**!)
+* [**AP1**](https://github.com/marinan87/smartsafe/issues/48): **we need to contact potential clients ASAP**
 * contacts at Ignite, PoY, Eliko
-* non-functional requirements must be adapted. See [here](https://drive.google.com/open?id=0Byw4AEomZK2eMnRpMldLQjFZZ3c) (Figure 14) to get an idea, how exactly (**TODO: action point**!)
+* [**AP2**](https://github.com/marinan87/smartsafe/issues/49): **non-functional requirements must be adapted**. See [here](https://drive.google.com/open?id=0Byw4AEomZK2eMnRpMldLQjFZZ3c) (Figure 14) to get an idea, how exactly
 * turned out that the high-level architecture diagram is really needed
 * functional requirements need to be revised together with representatives of potential clients
 * strive to have constant feedback from clients and make adaptations in an agile way

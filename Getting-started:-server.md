@@ -1,3 +1,5 @@
+**NB! Please note that the contents of this page is slightly outdated. I'll make the adaptations as soon as I have time for this. If in doubt or stuck with particular step, please ask.**
+
 ## Preparations
 
 _If you haven't yet installed JDK 8, please do it before executing the following steps. It is also assumed that you checked out project's Git repo._ 

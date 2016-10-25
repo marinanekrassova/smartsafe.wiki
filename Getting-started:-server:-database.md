@@ -1,6 +1,6 @@
 For prototyping purposes we use HSQLDB as a DBMS. You don't need to install the DBMS separately, it is already provided via Maven dependencies for `smartsafe-rest-dao` module.
 
-Here are described the steps you need to perform manually in order to import DB schema. The schema itself can be downloaded here.
+Here are described the steps you need to perform manually in order to import DB schema. The schema itself (file `create-schema.sql`) can be found in `server` directory of project repository.
 
 ## Start DBMS server
 
@@ -37,3 +37,17 @@ Again, start with right-clicking on the dependency hsqldb-1.8.0.10.jar and choos
 You should now see Connect dialog of HSQL Database manager. Select **HSQL Database Engine Server** as Type and press OK.
 
 ![connect](https://cloud.githubusercontent.com/assets/22557661/19681644/e83b818e-9ab2-11e6-849c-3d561c86e8c1.png)
+
+## Import schema
+
+Choose File - Open Script...  and navigate to the repository folder that contains DB schema ({project-root}/server). Select file `create-schema.sql` and press Execute. After that press Ctrl+R to refresh the tree (left sidebar).
+
+If everything went fine you should now see something like that:
+
+TODO
+
+You may now close Database Manager (File - Exit).
+
+## Shutdown DBMS server
+
+To stop the server, run `org.hsqldb.util.ShutdownServer` as Java application.

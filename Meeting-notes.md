@@ -1,6 +1,13 @@
 Here we keep our notes from meetings with supervisor and clients.
 Please make sure that all important stuff discussed on these meetings has its trace on this page.
-If we decided on the meeting that some general action is required to be taken, make sure that the corresponding issue is  created in Project [Smartsafe-Org](https://github.com/marinan87/smartsafe/projects/3). This issue should be linked from corresponding action point on this page. 
+If we decided on the meeting that some general action is required to be taken, make sure that the corresponding issue is  created in Project [Smartsafe-Org](https://github.com/marinan87/smartsafe/projects/3). This issue should be linked from corresponding action point on this page.
+
+Actual status of all created action points:
+
+| AP# | Description | Meeting | Link to issue | Status | Comment |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 1 | we need to contact potential clients ASAP | [19.10](https://github.com/marinan87/smartsafe/wiki/Meeting-notes#19102016) | [#48](https://github.com/marinan87/smartsafe/issues/48) | Open |  |
+| 2 | non-functional requirements must be adapted | [19.10](https://github.com/marinan87/smartsafe/wiki/Meeting-notes#19102016) | [#49](https://github.com/marinan87/smartsafe/issues/49) | Open |  |
 
 
 ## 10.10.2016

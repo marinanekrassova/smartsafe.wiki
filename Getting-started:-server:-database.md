@@ -40,14 +40,17 @@ You should now see Connect dialog of HSQL Database manager. Select **HSQL Databa
 
 ## Import schema
 
-Choose File - Open Script...  and navigate to the repository folder that contains DB schema ({project-root}/server). Select file `create-schema.sql` and press Execute. After that press Ctrl+R to refresh the tree (left sidebar).
+Choose File - Open Script...  and navigate to the repository folder that contains DB schema: `{project-root}/server`. Select file `create-schema.sql` and press Execute. After that press Ctrl+R to refresh the tree (left sidebar).
 
 If everything went fine you should now see something like that:
 
 ![executed](https://cloud.githubusercontent.com/assets/22557661/19683160/cdc52178-9ab9-11e6-981b-f225369d03e8.png)
 
-You may now close Database Manager (File - Exit).
+## Insert test data
+
+Again, choose File - Open Script... and navigate to folder `{project-root}/server`. Execute script `insert-data.sql`.
 
 ## Shutdown DBMS server
 
-To stop the server, run `org.hsqldb.util.ShutdownServer` as Java application.
+To stop the server, execute command SHUTDOWN.
+You may now close Database Manager (File - Exit).

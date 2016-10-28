@@ -1,5 +1,3 @@
-**NB! Please note that the contents of this page is slightly outdated. I'll make the adaptations as soon as I have time for this. If in doubt or stuck with particular step, please ask.**
-
 ## Preparations
 
 _If you haven't yet installed JDK 8, please do it before executing the following steps. It is also assumed that you checked out project's Git repo._ 
@@ -16,6 +14,9 @@ Close the Welcome screen.
 
 From the upper menu select Help - Eclipse Marketplace... Search for Spring Tool Suite plug-in. Install Spring Tool Suite (STS) for Eclipse 3.8.2.RELEASE. On the Confirm Selected Features screen leave all the options selected. Accept the agreement and wait until installation completion. Restart the Eclipse. Close the STS welcome screen.
 
+### Setup DB
+
+See instructions [here](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server:-database).
 
 ## Import projects
 
@@ -31,26 +32,36 @@ Press Browse... and navigate to the server folder inside local project's Git rep
 
 ![mavenprojects2](https://cloud.githubusercontent.com/assets/22557661/19595689/bcc7d8da-9793-11e6-9f8c-55f96b2b17d1.png)
 
-Uncheck the root pom.xml:
+Uncheck the root `pom.xml`, but leave all other `pom.xml`-s selected:
 
 ![mavenprojects3](https://cloud.githubusercontent.com/assets/22557661/19595837/6dbab2b6-9794-11e6-9b76-2fed978825cd.png)
 
 Press Finish and wait until import completion. In the right lower corner you may observe the progress of Building workspace operation.
 
-Add Problems view to the current perspective: Window - Show View - Other... - Problems. Make sure that projects have been compiled without errors.  
+Add Problems view to the current perspective: Window - Show View - Other... - Problems. Make sure that projects have been compiled without errors.
+
+## Start the DB server
+
+Follow the instructions [here](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server:-database#start-dbms-server).
 
 ## Run test application
 
-Press Ctrl + Shift + T to view Open Type dialog. Type "Appication" and select the one that resides in the 'helloworld' package.
+Press Ctrl + Shift + T to view Open Type dialog. Type "Appication" and select the one that resides in the module `smartsafe-applauncher`.
 
-![application](https://cloud.githubusercontent.com/assets/22557661/19596008/2e1bd4ea-9795-11e6-950e-9e84b2ea594a.png)
+![application](https://cloud.githubusercontent.com/assets/22557661/19813195/33297bde-9d41-11e6-8d7b-254715d353dd.png)
 
 In the opened Application.java source code editor, right click anywhere and choose Run As - Spring Boot App.
-If everything went correctly, you should see in Console output the following lines:
+If everything went correctly, you should see in Console output something like this:
 
-    2016-10-21 14:49:27.874  INFO 8180 --- [           main] s.b.c.e.t.TomcatEmbeddedServletContainer : Tomcat started on port(s): 8080 (http)
-    2016-10-21 14:49:27.878  INFO 8180 --- [           main] helloworld.Application                   : Started Application in 2.413 seconds (JVM running for 2.823)
+    [main] INFO  o.s.b.c.e.t.TomcatEmbeddedServletContainer - Tomcat started on port(s): 8443 (https)
+    [main] DEBUG o.s.w.c.s.StandardServletEnvironment - Adding [server.ports] PropertySource with highest search precedence
+    [main] INFO  com.smartsafe.Application - Started Application in 6.837 seconds (JVM running for 7.411)
 
-Open your browser and navigate to this [page](http://localhost:8080/greeting?name=User). Check that the output is:
+Open your browser and navigate to this [page](https://localhost:8443/greeting?name=User). When prompted to enter credentials, use these values:
+
+    username: 1234567890123456789012345678901234567890
+    password: 123456789012345678901234567890123456789012345678901234567890
+
+Check that the output is:
 
     {"id":1,"content":"Hello, User!"}

@@ -67,8 +67,8 @@ If everything went correctly, you should see in Console output something like th
 
 Open your browser and navigate to this [page](https://localhost:8443/greeting?name=User). When prompted to enter credentials, use these values:
 
-    username: 1234567890123456789012345678901234567890
-    password: 123456789012345678901234567890123456789012345678901234567890
+    username: 89b44e4d3c81ede05d0f5de8d1a68f754d73d997
+    password: ri6468xdAxBBAAAAAABBSfLOZ2e8UAnJ0otFI8V6_whVrN7fe00kBhvH39_rday3
 
 Check that the output is:
 

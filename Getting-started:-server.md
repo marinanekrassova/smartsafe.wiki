@@ -40,6 +40,14 @@ Press Finish and wait until import completion. In the right lower corner you may
 
 Add Problems view to the current perspective: Window - Show View - Other... - Problems. Make sure that projects have been compiled without errors.
 
+## Install Lombok
+
+Expand Maven dependencies under module `smartsafe-rest-api` and select `lombok-1.16.10.jar`:
+
+![lombok](https://cloud.githubusercontent.com/assets/22557661/19831715/8586d984-9e19-11e6-8b78-741b49b1e262.png)
+
+Right-click on the jar and select Run As... - Java Application. In the opened window, follow the instructions in order to install the plugin for Eclipse. After that you'll need to restart Eclipse.
+
 ## Start the DB server
 
 Follow the instructions [here](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server:-database#start-dbms-server).

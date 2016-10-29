@@ -59,7 +59,8 @@ implementing our project.
 * [Electron](http://electron.atom.io/)
 * [testrpc](https://github.com/ethereumjs/testrpc) 
 * [truffle](https://github.com/consensys/truffle)
-* [Eclipse Mars II](http://www.eclipse.org/downloads/packages/release/Mars/2) (+plugins: Spring Tools Suite, M2E, EGit)
+* [Eclipse Neon](http://www.eclipse.org/neon/) (+Spring Tools Suite)
+* [Lombok plugin](https://projectlombok.org/) for Eclipse
 * [Apache Tomcat 7](https://tomcat.apache.org/download-70.cgi)
 * [Apache Maven 3](https://maven.apache.org/download.cgi)
 * [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)

@@ -2,6 +2,7 @@
 
     cd smartsafe/client
     npm install
+    npm install browserify -g
 
 There is dependency `scrypt`, which uses `node-gyp` to build itself. If you run into errors during initial `npm install`, try to install `node-gyp` following instructions [here](https://github.com/nodejs/node-gyp).
 

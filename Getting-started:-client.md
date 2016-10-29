@@ -57,6 +57,8 @@ First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a
 
 ## Run app client and server
 
+Make sure to run testrpc first.
+
 #### Linux
 
     ./server.sh     # run server

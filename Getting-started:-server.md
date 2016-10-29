@@ -48,6 +48,17 @@ Expand Maven dependencies under module `smartsafe-rest-api` and select `lombok-1
 
 Right-click on the jar and select Run As... - Java Application. In the opened window, follow the instructions in order to install the plugin for Eclipse. After that you'll need to restart Eclipse.
 
+## (Optional) Install m2e-apt
+
+_This step can be skipped if you don't plan to use MapStruct for annotation processing-based resource generation. See classes `SmartsafeUserMapper` and generated `SmartsafeUserMapperImpl` to understand why it is useful._
+
+From Eclipse Marketplace find and install m2e-apt plugin. Restart Eclipse.
+After that, configure workspace according to instructions [here](http://mapstruct.org/documentation/1.1/reference/html/index.html) (2. Set up - from _If you are working with the Eclipse IDE, make sure to have..._ onward). Note that instead of recommended 'Automatically configure JDT APT' I used Experimental processing mode:
+
+![annotationproc](https://cloud.githubusercontent.com/assets/22557661/19832548/b762d4a2-9e2e-11e6-82e0-2381182d258f.png)
+
+To make sure that everything works correctly, open `SmartsafeUserMapper` class and try changing the name of the method `userDtoToUser` to something different. After saving, go to `SmartsafeUserMapperImpl` and see if it changed there too. If MapStruct annotation processing didn't kick in immediately, try closing project `smartsafe-rest-api` and opening it again - worked for me.
+
 ## Start the DB server
 
 Follow the instructions [here](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server:-database#start-dbms-server).

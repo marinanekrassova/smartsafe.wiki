@@ -59,7 +59,7 @@ implementing our project.
 * [Electron](http://electron.atom.io/)
 * [testrpc](https://github.com/ethereumjs/testrpc) 
 * [truffle](https://github.com/consensys/truffle)
-* [Eclipse Neon](http://www.eclipse.org/neon/) (+Spring Tools Suite)
+* [Eclipse Neon](http://www.eclipse.org/neon/) (+Spring Tools Suite, m2e, [m2e-apt](https://marketplace.eclipse.org/content/m2e-apt))
 * [Lombok plugin](https://projectlombok.org/) for Eclipse
 * [Mapstruct](http://mapstruct.org/)
 * [Apache Tomcat 7](https://tomcat.apache.org/download-70.cgi)

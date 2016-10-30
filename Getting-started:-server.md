@@ -1,3 +1,16 @@
+# Contents
+* [Preparations](#preparations)
+    * [Maven](#maven)
+    * [Eclipse](#eclipse)
+    * [Setup DB](#setup-db)
+* [Import projects](#import-projects)
+* [Install Lombok](#install-lombok)
+* [(Optional) Install m2e-apt](#optional-install-m2e-apt)
+* [Start the DB server](#start-the-db-server)
+* [Run test application](#run-test-application)
+
+***
+
 ## Preparations
 
 _If you haven't yet installed JDK 8, please do it before executing the following steps. It is also assumed that you checked out project's Git repo._ 

@@ -12,12 +12,6 @@ _If you get errors like `EACCES: Permission denied` when running `npm install`, 
 
 _Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership. **There are times when you do not want to change ownership** of the default directory that npm uses (i.e. /usr)_ https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
-## Set up Dropbox config
-
-    cp dropbox-auth.json.example dropbox-auth.json
-
-[Acquire your own Dropbox API key and secret](https://www.dropbox.com/developers/apps/create)
-
 ## 1. Testing env setup (Linux only)
 ### Install testrpc & truffle
 For testrpc you’ll need Python and pip.

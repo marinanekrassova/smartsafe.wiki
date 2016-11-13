@@ -39,7 +39,7 @@ Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Build
 #### Testing node
 Start geth console and log to gethLog 
  
-    geth --dev --datadir ~/dapps/testing/00/ --port 30310 --rpcaddr="0.0.0.0" --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 --solc ./node_modules/solc/solcjs console 2>> gethLog
+    geth --dev --datadir ~/dapps/testing/00/ --port 30310 --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 --solc ./node_modules/solc/solcjs console 2>> gethLog
 
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
@@ -56,10 +56,8 @@ Make sure to run testrpc first.
 
 #### Linux
 
-    ./server.sh     # run server
     ./client.sh     # run client
 
 #### Windows
 
-    npm run-script startServer     # run server
     npm start                      # run client

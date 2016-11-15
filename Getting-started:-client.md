@@ -12,21 +12,29 @@ _If you get errors like `EACCES: Permission denied` when running `npm install`, 
 
 _Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership. **There are times when you do not want to change ownership** of the default directory that npm uses (i.e. /usr)_ https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
-## 1. Testing env setup (Linux only)
+## 1. Testing env setup
 ### Install testrpc & truffle
-For testrpc you’ll need Python and pip.
+Testrpc is a faster testing alternative to an actual Ethereum chain. For testrpc you’ll need Python and pip.
 
-    npm install -g ethereumjs-testrpc
-
-#### Optional (for contract tests)
-
+    npm install ethereumjs-testrpc # already included in Client's the package.json
     apt get solc # for truffle
     npm install -g truffle
+
+#### Optional (linter for .sol files)
+
     npm install -g solium
 
 ### Run testrpc
 
     ./testrpc.sh
+
+### Running the app with testrpc
+Everytime you restart testrpc, you need to re-deploy the contracts to the chain. For this, run:
+    truffle migrate
+Note that Testrpc will also forget about any data loaded up to the chain, when you stop it.
+
+After that you can run the client.
+    ./client.sh
 
 ## 2. Geth setup
 

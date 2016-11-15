@@ -51,28 +51,24 @@ Start geth console and log to gethLog
 
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
-    geth --dev --ipcpath ~/Library/Ethereum/geth.ipc --nodiscover --networkid 4567890 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --genesis ~/Ethereum/TestGenesis.json --mine --unlock=0 1 --verbosity 6 --pprof --pprofport 6110 init ~/Ethereum/TestGenesis.json console 2>> gethLog
+> Don't use --dev, as it is being depracated.
 
-> --dev does the following things to make development easy (source):
-    Sets --vmdebug (Virtual Machine debug output)  
-    Sets --maxpeers 0 (Networking disabled)  
-    Sets --gasprice 0 (Make your contracts affordable)  
-    Sets --port 0 (Listen on a random port)  
-    Sets --shh (Whisper protocol enabled)  
-    Sets --datadir to a temporary directory on your hard drive  
-    Enables "dev mode", which causes geth to automatically generate a new genesis block the first time you run it.  
-http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network  
+    geth init ~/Ethereum/TestGenesis.json --datadir ~/Ethereum/datadir --ipcpath ~/Library/Ethereum/geth.ipc --nodiscover --networkid 4567890 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --maxpeers 0 --mine --unlock=0 1 --gasprice 0 --vmdebug --verbosity 6 --pprof --pprofport 6110 console 2>> gethLog
 
-If you have a geth node running, you can attach another geth instance to it using:
+If you have a geth node running, you can attach another geth instance to it using: 
+ 
     geth attach
 
 Now you’ll need to initialize a new account on the testnest, and set it as your etherbase (the address that will receive mining rewards). In the javascript console type:
+ 
     personal.newAccount("password")
 
-Now we’ll set it as the etherbase:
+Now we’ll set it as the etherbase:  
+
     miner.setEtherbase(personal.listAccounts[0])
 
-Start mining
+Start mining  
+
     // starting miner
     miner.start(8);
     // sleep for 10 blocks.
@@ -81,7 +77,7 @@ Start mining
 
 
 #### Public ($$$) TODO!
-    geth --datadir ~/Ethereum/datadir --maxpeers 0
+    geth --maxpeers 0
 
 ## 3. Geth setup (Windows)
 

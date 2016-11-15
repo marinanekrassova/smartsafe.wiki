@@ -51,7 +51,17 @@ Start geth console and log to gethLog
 
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
-    geth --dev --datadir ~/Ethereum/datadir --nodiscover --maxpeers 0 --networkid 4567890 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --genesis ~/Ethereum/TestGenesis.json --mine --unlock=0 1 --verbosity 6 --pprof --pprofport 6110 init ~/Ethereum/TestGenesis.json console 2>> gethLog
+    geth --dev --ipcpath ~/Library/Ethereum/geth.ipc --nodiscover --networkid 4567890 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --genesis ~/Ethereum/TestGenesis.json --mine --unlock=0 1 --verbosity 6 --pprof --pprofport 6110 init ~/Ethereum/TestGenesis.json console 2>> gethLog
+
+> --dev does the following things to make development easy (source):
+    Sets --vmdebug (Virtual Machine debug output)
+    Sets --maxpeers 0 (Networking disabled)
+    Sets --gasprice 0 (Make your contracts affordable)
+    Sets --port 0 (Listen on a random port)
+    Sets --shh (Whisper protocol enabled)
+    Sets --datadir to a temporary directory on your hard drive
+    Enables "dev mode", which causes geth to automatically generate a new genesis block the first time you run it.
+http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network
 
 If you have a geth node running, you can attach another geth instance to it using:
     geth attach
@@ -71,11 +81,7 @@ Start mining
 
 
 #### Public ($$$) TODO!
-
-    geth --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
-
-### Mine some blocks 
-First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network
+    geth --datadir ~/Ethereum/datadir --maxpeers 0
 
 ## 3. Geth setup (Windows)
 

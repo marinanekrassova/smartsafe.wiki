@@ -16,7 +16,7 @@ _Another possible reason: some file/folder in node_modules has owner screwed up.
 ### Install testrpc & truffle
 Testrpc is a faster testing alternative to an actual Ethereum chain. For testrpc you’ll need Python and pip.
 
-    npm install ethereumjs-testrpc # already included in Client's the package.json
+    npm install -g ethereumjs-testrpc
     apt get solc # for truffle
     npm install -g truffle
 

@@ -53,7 +53,8 @@ Start geth console and log to gethLog
 
 > Don't use --dev, as it is being depracated.
 
-    geth init ~/Ethereum/TestGenesis.json --datadir ~/Ethereum/datadir --ipcpath ~/Library/Ethereum/geth.ipc --nodiscover --networkid 4567890 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --maxpeers 0 --mine --unlock=0 1 --gasprice 0 --vmdebug --verbosity 6 --pprof --pprofport 6110 console 2>> gethLog
+    geth --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --maxpeers 0 --gasprice 0--verbosity 6 --pprof --pprofport 6110 init ~/Ethereum/testnet/TestGenesis.json 
+console 2>> gethLog
 
 If you have a geth node running, you can attach another geth instance to it using: 
  

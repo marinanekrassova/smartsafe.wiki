@@ -20,6 +20,8 @@ Testrpc is a faster testing alternative to geth. For testrpc you’ll need Pytho
     apt get solc # for truffle
     npm install -g truffle
 
+_If you run into issues with secp256k1, check that you have all requirements installed: https://github.com/cryptocoinjs/secp256k1-node/tree/15e14632eabfa54248af97f3ff7a9dcf96f67271#windows_
+
 #### Optional (linter for .sol files)
 
     npm install -g solium

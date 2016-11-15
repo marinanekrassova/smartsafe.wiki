@@ -12,7 +12,7 @@ _If you get errors like `EACCES: Permission denied` when running `npm install`, 
 
 _Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership. **There are times when you do not want to change ownership** of the default directory that npm uses (i.e. /usr)_ https://docs.npmjs.com/getting-started/fixing-npm-permissions
 
-## 1. Testing env setup
+## 1. Testing env setup (Linux only!)
 ### Install testrpc & truffle
 Testrpc is a faster testing alternative to geth. For testrpc you’ll need Python and pip.
 
@@ -38,31 +38,58 @@ Note that Testrpc will also forget about any data loaded up to the chain, when y
 After that you can run the client.
     ./client.sh
 
-## 2. Geth setup
+## 2. Geth setup (Linux)
 
 ### Install Geth 
 
 Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
-### Run Geth (TODO)
+### Run Geth
 
-#### Testing node
+#### Private chain
 Start geth console and log to gethLog 
- 
-    geth --dev --datadir ~/dapps/testing/00/ --port 30310 --rpccorsdomain="*" --mine --unlock=0 1 --rpcport 8110 --networkid 4567890 --nodiscover --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 --solc ./node_modules/solc/solcjs console 2>> gethLog
 
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
-#### Live running node
+    geth --dev --datadir ~/Ethereum/datadir --nodiscover --maxpeers 0 --networkid 4567890 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --genesis ~/Ethereum/TestGenesis.json --mine --unlock=0 1 --verbosity 6 --pprof --pprofport 6110 init ~/Ethereum/TestGenesis.json console 2>> gethLog
+
+If you have a geth node running, you can attach another geth instance to it using:
+    geth attach
+
+Now you’ll need to initialize a new account on the testnest, and set it as your etherbase (the address that will receive mining rewards). In the javascript console type:
+    personal.newAccount("password")
+
+Now we’ll set it as the etherbase:
+    miner.setEtherbase(personal.listAccounts[0])
+
+Start mining
+    // starting miner
+    miner.start(8);
+    // sleep for 10 blocks.
+    admin.sleepBlocks(10);
+    // then stop mining (just not to burn heat in vain)
+
+
+#### Public ($$$) TODO!
 
     geth --ipcpath safebox --rpc --solc ./node_modules/solc/solcjs
 
 ### Mine some blocks 
 First answer @ http://ethereum.stackexchange.com/questions/125/how-do-i-set-up-a-private-ethereum-network
 
+## 3. Geth setup (Windows)
+
+### Install Geth 
+
+Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
+
+### Run Geth
+#### Private chain
+#### Public ($$$) TODO!
+
 ## Run app client and server
 
-Make sure to run testrpc first.
+Make sure to run the chain node first.
 
 #### Linux
 
@@ -70,4 +97,4 @@ Make sure to run testrpc first.
 
 #### Windows
 
-    npm start                      # run client
+    npm start       # run client

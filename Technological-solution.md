@@ -23,19 +23,19 @@ One of the possible solutions:
 <p><i>As we decided earlier, each user will still have a pair of private/public key, which is generated on the first run of client app. The public keys of users are still to be stored in our server.</i>
 <ol>
 <li>Use symmetric key encryption (AES-256-CTR - parallel) to encrypt/decrypt the file itself. For each file to be uploaded to Dropbox, we shall generate this key randomly and encrypt the file with this key before uploading. 
-<li>Encrypted file is uploaded to Dropbox, user receives unique link to the uploaded file. If user has a dropbox directory then move the file there instead of the uploading through the app.
+<li>Encrypted file is uploaded to Dropbox, user receives unique link to the uploaded file. If user has a Dropbox directory then move the file there instead of the uploading through the app.
 <li>A SHA256 hash of the encrypted file is calculated locally. Link and hash are combined into one string, encrypted with generated key from step 1 (to be discussed, probably it's not necessary), and pushed to Ethereum. Maybe this information should also contain the current system date/time (TBD).
 <li>After that, this generated key itself is encrypted with file author's public key. The encrypted key, together with the author's user ID and path to Dropbox file, are uploaded to our server. A copy of this information will be stored in file author's local storage (backup in case our REST service is unavailable).
-<li>If the author wants to access his/her file, he or she downloads the file from Dropbox, obtains the encrypted key for that file from our server (or local copy), and decrypts the file **key** with the private user key. Then the decrypted key is used to decrypt the **file** itself.
+<li>If the author wants to access their file, he or she downloads the file from Dropbox, obtains the encrypted key for that file from our server (or local copy), and decrypts the file <u>key</u> with the private user key. Then the decrypted key is used to decrypt the <u>file</u> itself.
 <li>If the author wants to share this file with another user, he or she:
 <ul>
 <li>Obtains a public key of the addressee from our server (as in our initial scheme).
-<li>Obtains an encrypted key for the file to be shared from our server and decrypts it with his/her private key.
+<li>Obtains an encrypted key for the file to be shared from our server and decrypts it with their private key.
 <li>Encrypts this key again with the public key of addressee.
 <li>Uploads the encrypted key, with addressee ID and link to Dropbox file, to our server. Addressee receives notification about incoming file.
 <li>Addressee gets the link to file and encrypted key. 
 <li>Addressee downloads the file from Dropbox. Addressee can calculate the hash of downloaded file, and verify that this pair of hash and link exists in blockchain (=file is unchanged).
-<li>Addressee decrypts the file **key** with his/her private key, and then decrypts the file itself.
+<li>Addressee decrypts the file <u>key</u> with their private key, and then decrypts the file itself.
 </ul>
 </ol>
 ![sharing a link with another user](https://cloud.githubusercontent.com/assets/11898033/19360491/86a8b3da-9187-11e6-8610-15ea17b8cc89.jpg)

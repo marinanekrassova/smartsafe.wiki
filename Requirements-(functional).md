@@ -18,7 +18,3 @@
 FR1:
 
 ![registration of a new user](https://cloud.githubusercontent.com/assets/11898033/19360458/5b845aec-9187-11e6-9f09-136b73104c91.jpg)
-
-FR5:
-
-![sharing a link with another user](https://cloud.githubusercontent.com/assets/11898033/19360491/86a8b3da-9187-11e6-8610-15ea17b8cc89.jpg)

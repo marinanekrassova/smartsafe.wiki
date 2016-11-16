@@ -1,0 +1,1 @@
+![registration of a new user](https://cloud.githubusercontent.com/assets/11898033/19360458/5b845aec-9187-11e6-9f09-136b73104c91.jpg)

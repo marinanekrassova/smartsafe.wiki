@@ -57,7 +57,7 @@ Start geth console and log to gethLog
 
 If you have a geth node running, you can attach another geth instance to it using: 
  
-    geth attach
+    geth attach ipc:/Ethereum_datadir_path/geth.ipc
 
 Now you’ll need to initialize a new account on the testnest, and set it as your etherbase (the address that will receive mining rewards). In the javascript console type:
  

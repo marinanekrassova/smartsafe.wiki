@@ -90,6 +90,20 @@ Start mining
     geth --maxpeers 0
 
 ## 3. Geth setup (Windows)
+Download archive containing geth.exe from [here](https://ethereum.github.io/go-ethereum/downloads/). Place it in the cloned directory.
+
+Start off with running
+
+    init-chain.bat
+followed by
+
+    start-geth.bat
+Leave geth running in this command window and open a new one, where you start
+
+    .\geth.exe attach
+This opens the geth console and create a new account and assign it to etherbase (like in previous section); for mining run
+
+    start-geth-with-mining.bat
 
 ### Install Geth 
 

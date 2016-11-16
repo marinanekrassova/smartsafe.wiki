@@ -35,7 +35,13 @@ Everytime you restart testrpc, you need to re-deploy the contracts to the chain.
 Note that Testrpc will also forget about any data loaded up to the chain, when you stop it.
 
 After that you can run the client.
+
     ./client.sh
+
+To run Electron app:
+
+    npm run-script electron
+
 
 ## 2. Geth setup (Linux)
 

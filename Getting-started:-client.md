@@ -2,7 +2,6 @@
 
     cd smartsafe/client
     npm install
-    npm install browserify -g
 
 There is dependency `scrypt`, which uses `node-gyp` to build itself. If you run into errors during initial `npm install`, try to install `node-gyp` following instructions [here](https://github.com/nodejs/node-gyp).
 
@@ -36,7 +35,14 @@ Everytime you restart testrpc, you need to re-deploy the contracts to the chain.
 Note that Testrpc will also forget about any data loaded up to the chain, when you stop it.
 
 After that you can run the client.
+
     ./client.sh
+
+To run Electron app:
+
+    npm run-script electron
+
+_If you get error window on opening app, close it, go to `/client` folder and delete all files that look like `.node-xmlhttprequest-sync-xxxxx`. App should now open._
 
 ## 2. Geth setup (Linux)
 
@@ -47,17 +53,21 @@ Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Build
 ### Run Geth
 
 #### Private chain
+The instructions for setting up the chain's configuration: https://billmarino2.github.io/general/2015/12/09/JURIX-2015-setting-up-an-ethereum-testnet.html  
+
 Start geth console and log to gethLog 
 
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
-> Don't use --dev, as it is being deprecated.
+> Don't use --dev, as it is being depracated.
 
-    geth --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310  --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --maxpeers 0 --gasprice 0 --verbosity 6 --pprof --pprofport 6110 init ~/Ethereum/testnet/TestGenesis.json console 2>> gethLog
+> "init /Ethereum_testnet_path/TestGenesis.json" is only required the first time the chain is started
+
+    geth --unlock "0x160b4f3722daa4b6e7db3d27e72f46ad39e404a1" --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
 If you have a geth node running, you can attach another geth instance to it using: 
  
-    geth attach
+    geth attach ipc:/Ethereum_datadir_path/geth.ipc
 
 Now you’ll need to initialize a new account on the testnest, and set it as your etherbase (the address that will receive mining rewards). In the javascript console type:
  
@@ -74,7 +84,7 @@ Start mining
     // sleep for 10 blocks.
     admin.sleepBlocks(10);
     // then stop mining (just not to burn heat in vain)
-
+    miner.stop();
 
 #### Public ($$$) TODO!
     geth --maxpeers 0
@@ -83,11 +93,10 @@ Start mining
 
 ### Install Geth 
 
-Download binary/installer from https://ethereum.github.io/go-ethereum/downloads/. Geth.exe should be present in %PATH% environment variable or can be referenced directly.
+Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
 ### Run Geth
 #### Private chain
-    geth --datadir %USERPROFILE%/Ethereum/testnet/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpcport 8110 --rpcapi "web3" --rpccorsdomain="*" --maxpeers 0 --gasprice 0 --verbosity 6 --pprof --pprofport 6110 init %USERPROFILE%/Ethereum/testnet/TestGenesis.json console >> geth.log 2>&1
 #### Public ($$$) TODO!
 
 ## Run app client and server

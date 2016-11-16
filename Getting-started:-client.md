@@ -63,7 +63,7 @@ Start geth console and log to gethLog
 
 > "init /Ethereum_testnet_path/TestGenesis.json" and "unlock address" is only required the first time the chain is started
 
-    geth --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
+    geth --unlock "0x160b4f3722daa4b6e7db3d27e72f46ad39e404a1" --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
 If you have a geth node running, you can attach another geth instance to it using: 
  

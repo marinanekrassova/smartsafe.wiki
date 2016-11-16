@@ -1,6 +1,6 @@
 <table>
 <tr><th>Req. ID</th><th>Description</th><th>Issue no.</th></tr>
-<tr><td>FR1</td><td>**Creating an account, required keys for the user on running the app the first time**</td><td><a href="https://github.com/marinan87/smartsafe/issues/13">#13</a>,<a href="https://github.com/marinan87/smartsafe/issues/15">#15</a>,<a href="https://github.com/marinan87/smartsafe/issues/16">#16</a>,<a href="https://github.com/marinan87/smartsafe/issues/35">#35</a></td></tr>
+<tr><td>FR1</td><td><a href="https://github.com/marinan87/smartsafe/wiki/Requirements-(functional):-registration-of-a-new-user"><b>Creating an account, required keys for the user on running the app the first time</b></a></td><td><a href="https://github.com/marinan87/smartsafe/issues/13">#13</a>,<a href="https://github.com/marinan87/smartsafe/issues/15">#15</a>,<a href="https://github.com/marinan87/smartsafe/issues/16">#16</a>,<a href="https://github.com/marinan87/smartsafe/issues/35">#35</a></td></tr>
 
 <tr><td>FR2</td><td>Encryption and decryption the file with user's keys</td><td><a href="https://github.com/marinan87/smartsafe/issues/1">#1</a>,<a href="https://github.com/marinan87/smartsafe/issues/33">#33</a>,<a href="https://github.com/marinan87/smartsafe/issues/20">#20</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a></td></tr>
 
@@ -14,7 +14,3 @@
 
 <tr><td>FR7</td><td>Sending to and getting metadata from the blockchain</td><td><a href="https://github.com/marinan87/smartsafe/issues/26">#26</a>,<a href="https://github.com/marinan87/smartsafe/issues/24">#24</a>,<a href="https://github.com/marinan87/smartsafe/issues/23">#23</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a>,<a href="https://github.com/marinan87/smartsafe/issues/42">#42</a></td></tr>
 </table>
-
-FR1:
-
-![registration of a new user](https://cloud.githubusercontent.com/assets/11898033/19360458/5b845aec-9187-11e6-9f09-136b73104c91.jpg)

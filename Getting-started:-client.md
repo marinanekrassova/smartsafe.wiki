@@ -42,6 +42,7 @@ To run Electron app:
 
     npm run-script electron
 
+_If you get error window on opening app, close it, go to `/client` folder and delete all files that look like `.node-xmlhttprequest-sync-xxxxx`. App should now open._
 
 ## 2. Geth setup (Linux)
 

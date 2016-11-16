@@ -74,7 +74,7 @@ Start mining
     // sleep for 10 blocks.
     admin.sleepBlocks(10);
     // then stop mining (just not to burn heat in vain)
-
+    miner.stop();
 
 #### Public ($$$) TODO!
     geth --maxpeers 0

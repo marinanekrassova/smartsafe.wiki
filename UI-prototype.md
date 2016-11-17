@@ -1,1 +1,1 @@
-sd
+![Handdrawn prototype](https://cloud.githubusercontent.com/assets/9281415/20389508/974d7ebc-acd2-11e6-8600-3fd753e17aa2.jpg)

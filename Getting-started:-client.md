@@ -107,7 +107,7 @@ followed by
 
     .\geth.exe --datadir .\chain\testnet console
 This opens the geth console and create a new account and assign it to etherbase (like in previous section).
-Now you can start geth from
+Now you can start geth from (you'll need to enter the password for unlocking the account)
 
     start-geth.bat
 for mining run

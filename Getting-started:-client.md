@@ -61,9 +61,11 @@ Start geth console and log to gethLog
 
 > Don't use --dev, as it is being depracated.
 
-> "init /Ethereum_testnet_path/TestGenesis.json" is only required the first time the chain is started
+geth --datadir ~/Ethereum/datadir init ~/Ethereum/testnet/TestGenesis.json
 
-    geth --unlock=0 1 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
+> "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started
+
+    geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
 If you have a geth node running, you can attach another geth instance to it using: 
  

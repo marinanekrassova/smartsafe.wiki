@@ -63,9 +63,10 @@ Alternatively, get the config from client/chain/
 
 geth --datadir ~/Ethereum/datadir init ~/Ethereum/testnet/TestGenesis.json
 
-> "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started. If you got the config from client/chain/, *you don't need to do it*
+> "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started. If you got the config from client/chain/, **you don't need to do it**
 
-Start geth console and log to gethLog 
+Start geth console and log to gethLog (If you got the config from client/chain, skip to chapter 4, after this)
+
     geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
 If you have a geth node running, you can attach another geth instance to it using: 
@@ -108,7 +109,7 @@ This opens the geth console and create a new account and assign it to etherbase 
 
     start-geth-with-mining.bat
 
-## Run app client and server
+## 4. Run app client and server
 
 Make sure to run the chain node first.
 

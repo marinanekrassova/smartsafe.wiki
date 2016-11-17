@@ -30,3 +30,6 @@ Our web service provides the contacts for the client and from there he will have
 
 However, since public Ethereum blockchain costs real money, the final release will be using a private chain, but this is a minor concern - all private chains are are essentially chains just with limited user access and with zero usage fees.
 
+## Release notes
+
+## Collaboration infrastructure

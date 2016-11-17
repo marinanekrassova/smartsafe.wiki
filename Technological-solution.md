@@ -57,6 +57,10 @@ implementing our project.
 * [Geth](https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum)
 * [npm](https://www.npmjs.com/)
 * [Electron](http://electron.atom.io/)
+* [React](https://facebook.github.io/react/)
+* [Redux](http://redux.js.org/)
+* [Mocha](https://mochajs.org/) - clientside testing
+* [Istanbul](https://github.com/gotwarlost/istanbul) - clientside coverage
 * [testrpc](https://github.com/ethereumjs/testrpc) 
 * [truffle](https://github.com/consensys/truffle)
 * [Eclipse Neon](http://www.eclipse.org/neon/) (+Spring Tools Suite, m2e, [m2e-apt](https://marketplace.eclipse.org/content/m2e-apt), EclEmma)

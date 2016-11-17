@@ -55,8 +55,6 @@ Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Build
 #### Private chain
 The instructions for setting up the chain's configuration: https://billmarino2.github.io/general/2015/12/09/JURIX-2015-setting-up-an-ethereum-testnet.html  
 
-Start geth console and log to gethLog 
-
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
 > Don't use --dev, as it is being depracated.
@@ -65,6 +63,7 @@ geth --datadir ~/Ethereum/datadir init ~/Ethereum/testnet/TestGenesis.json
 
 > "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started
 
+Start geth console and log to gethLog 
     geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
 If you have a geth node running, you can attach another geth instance to it using: 

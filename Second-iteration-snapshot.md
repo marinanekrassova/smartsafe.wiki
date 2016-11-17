@@ -15,3 +15,18 @@ RESTful web service, on the other hand, is mainly complete.
 ## Build process
 The build and test lifecycle is presented here in the wiki, here and here. The client and the server have both test tasks that are run by the committers. However, since the prototype has been changing rapidly, the test-coverage can be lacking (client-side), but more integration tasks will be added during the 3rd iteration to ensure the robustness of the final release.
 
+## Requirements
+All requirements are noted in our wiki (Functional and Non-functional). Preliminary UI prototype can be found here.
+
+##Scope
+
+As is the usual case, not everything went according to plan - some issues planned for 2nd iteration were postponed to 3rd iteration and some tasks were resolved faster than hoped for (mainly thanks to some functionality being present in the project this idea is forked from).
+
+Unresolved tasks are dealt with case-by-case and prioritized accordingly while being agile - meaning priorities may change more than once.
+
+For the final release, the main will have all components connected with most important functionality working. This means that the client is able to use the Electron client to upload, download & encrypt his connected Dropbox files with the side-effect of saving the file metadata unto Ethereum blockchain. The client will have the functionality of seeing his files being verified live to ensure that those have not been tampered with. Also, alongside adding & deleting Dropbox files, there will be an option to share (encrypted) files with client’s contacts securely.
+
+Our web service provides the contacts for the client and from there he will have the chance of choosing one or multiple contacts to share the file with. The recipients can verify the file’s integrity and authenticity.
+
+However, since public Ethereum blockchain costs real money, the final release will be using a private chain, but this is a minor concern - all private chains are are essentially chains just with limited user access and with zero usage fees.
+

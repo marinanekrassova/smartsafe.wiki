@@ -44,6 +44,10 @@ To run Electron app:
 
 _If you get error window on opening app, close it, go to `/client` folder and delete all files that look like `.node-xmlhttprequest-sync-xxxxx`. App should now open._
 
+_NOTE! There is no error window on Linux, but you still need to go and delete `.node-xmlhttprequest-sync-xxxxx` files from `/client`.
+
+On first run, Dropbox login window will open in a new browser tab. Login in and give app permission to use a folder in your Dropbox (the folder will be generated for you). You can close the tab after authentication.
+
 ## 2. Geth setup (Linux)
 
 ### Install Geth 

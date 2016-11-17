@@ -105,14 +105,15 @@ Start off with running
     init-chain.bat
 followed by
 
-    start-geth.bat
-Leave geth running in this command window and open a new one, where you start
+    .\geth.exe --datadir .\chain\testnet console
+This opens the geth console and create a new account and assign it to etherbase (like in previous section).
+Now you can start geth from
 
-    .\geth.exe attach
-This opens the geth console and create a new account and assign it to etherbase (like in previous section); for mining run
+    start-geth.bat
+for mining run
 
     start-geth-with-mining.bat
-
+Leave either one running.
 ## 4. Run app client and server
 
 Make sure to run the chain node first.

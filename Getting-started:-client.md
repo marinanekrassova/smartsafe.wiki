@@ -2,6 +2,8 @@
 
 In order to run this app, you need Node 6.9 >= and npm. Instructions for it: http://blog.teamtreehouse.com/install-node-js-npm-windows (if you're a Linux user, we trust you're smart enough to know how to do it yourself)
 
+Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or create a Dropbox developer app.
+
 ## Install 
 
     cd smartsafe/client

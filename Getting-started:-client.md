@@ -1,3 +1,7 @@
+## Prerequisites
+
+In order to run this app, you need Node 6.9 >= and npm. Instructions for it: http://blog.teamtreehouse.com/install-node-js-npm-windows
+
 ## Install 
 
     cd smartsafe/client

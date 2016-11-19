@@ -2,7 +2,7 @@
 
 In order to run this app, you need Node 6.9 >= and npm. Instructions for it: http://blog.teamtreehouse.com/install-node-js-npm-windows (if you're a Linux user, we trust you're smart enough to know how to do it yourself)
 
-Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or create a Dropbox developer app.
+Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or create a Dropbox developer app (example of what the file should look like is in the client directory).
 
 ## Install 
 
@@ -96,7 +96,7 @@ Now we’ll set it as the etherbase:
 
 ## 3. Geth setup (Windows)
 Read the instructions for Linux first.
-Download geth.exe from [here](https://ethereum.github.io/go-ethereum/downloads/) -- under stable releases. Place it in the cloned directory.
+Download geth.msi [here](https://ethereum.github.io/go-ethereum/downloads/). Place it in the cloned directory.
 
 Start off with running (**in the client dir, as an administrator. If it starts generating DAG, it is a good idea to let it end that process before continuing**)
 

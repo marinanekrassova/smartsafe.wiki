@@ -61,7 +61,7 @@ The instructions for setting up the chain's configuration: https://billmarino2.g
 
 **Get the config from client/chain/**
 
-Start geth console and log to gethLog 
+Start geth console (**if it starts generating DAG, it is a good idea to let it end that process before continuing**)
 
     geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
@@ -102,7 +102,7 @@ Now we’ll set it as the etherbase:
 Read the instructions for Linux first.
 Download geth.exe from [here](https://ethereum.github.io/go-ethereum/downloads/) -- under stable releases. Place it in the cloned directory.
 
-Start off with running (**in the client dir, as an administrator**) 
+Start off with running (**in the client dir, as an administrator. If it starts generating DAG, it is a good idea to let it end that process before continuing**)
 
 This opens the geth console and create a new account and assign it to etherbase (like in previous section).
 Now you can start geth from (**you'll need to enter the password "pwd" for unlocking the account**)

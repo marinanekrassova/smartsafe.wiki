@@ -38,16 +38,6 @@ After that you can run the client.
 
     ./client.sh
 
-To run Electron app:
-
-    npm run-script electron
-
-_If you get error window on opening app, close it, go to `/client` folder and delete all files that look like `.node-xmlhttprequest-sync-xxxxx`. App should now open._
-
-_*NB!* There is no error window on Linux, but you still need to go and delete `.node-xmlhttprequest-sync-xxxxx` files from `/client`._
-
-On first run, Dropbox login window will open in a new browser tab. Login in and give app permission to use a folder in your Dropbox (the folder will be generated for you). You can close the tab after authentication.
-
 ## 2. Geth setup (Linux)
 
 ### Install Geth 
@@ -61,7 +51,7 @@ The instructions for setting up the chain's configuration: https://billmarino2.g
 
 **Get the config from client/chain/**
 
-Start geth console (**if it starts generating DAG, it is a good idea to let it end that process before continuing**)
+Start geth console (**if it starts generating DAG, it is a good idea to let it end that process before continuing**). The password is "pwd"
 
     geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
@@ -133,3 +123,13 @@ Make sure to run the chain node first.
 #### Windows
 
     npm start       # run client
+
+To run Electron app:
+
+    npm run-script electron
+
+_If you get error window on opening app, close it, go to `/client` folder and delete all files that look like `.node-xmlhttprequest-sync-xxxxx`. App should now open._
+
+_*NB!* There is no error window on Linux, but you still need to go and delete `.node-xmlhttprequest-sync-xxxxx` files from `/client`._
+
+On first run, Dropbox login window will open in a new browser tab. Login in and give app permission to use a folder in your Dropbox (the folder will be generated for you). You can close the tab after authentication.

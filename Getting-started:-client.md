@@ -61,17 +61,28 @@ The instructions for setting up the chain's configuration: https://billmarino2.g
 
 **Get the config from client/chain/**
 
-> It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
+Start geth console and log to gethLog 
 
-> Don't use --dev, as it is being depracated.
+    geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
+
+Start mining (this is a resource hog, so run it seconds before you run the client in chapter 4) and **skip to chapter 4** 
+
+    // starting miner
+    miner.start(8);
+    // sleep for 10 blocks.
+    admin.sleepBlocks(10);
+    // then stop mining (just not to burn heat in vain)
+    miner.stop();
+
+#### Private chain developer info
+
+> "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started.
 
 geth --datadir ~/Ethereum/datadir init ~/Ethereum/testnet/TestGenesis.json
 
-> "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started. If you got the config from client/chain/, **you don't need to do it**
+> It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
-Start geth console and log to gethLog (**if you got the config from client/chain, skip to chapter 4, after this**)
-
-    geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
+> Don't use --dev, as it is being depracated.
 
 If you have a geth node running, you can attach another geth instance to it using: 
  
@@ -85,40 +96,33 @@ Now we’ll set it as the etherbase:
 
     miner.setEtherbase(personal.listAccounts[0])
 
-Start mining  
-
-    // starting miner
-    miner.start(8);
-    // sleep for 10 blocks.
-    admin.sleepBlocks(10);
-    // then stop mining (just not to burn heat in vain)
-    miner.stop();
-
 #### Public ($$$) TODO!
 
 ## 3. Geth setup (Windows)
 Read the instructions for Linux first.
-Download archive containing geth.exe from [here](https://ethereum.github.io/go-ethereum/downloads/). Place it in the cloned directory.
+Download geth.exe from [here](https://ethereum.github.io/go-ethereum/downloads/) -- under stable releases. Place it in the cloned directory.
 
-Start off with running
-
-    init-chain.bat
-
-followed by
-
-    .\geth.exe --datadir .\chain\testnet console
+Start off with running (**in the client dir, as an administrator**) 
 
 This opens the geth console and create a new account and assign it to etherbase (like in previous section).
-Now you can start geth from (you'll need to enter the password for unlocking the account)
+Now you can start geth from (**you'll need to enter the password "pwd" for unlocking the account**)
 
-    start-geth.bat
+    .\start-geth.bat
 
-for mining run
+Then cd into C:\Users\...\smartsafe\client\chain\testnet (... being unique to each user) and run
+    .\geth.exe attach
 
-    start-geth-with-mining.bat
+It should say "Welcome to the Geth JavaScript console!"
 
-Leave either one running.
-## 4. Run app client and server
+Now, start the miner (this is a resource hog, so run it seconds before you run the client) 
+
+    miner.start()
+
+To stop it, run
+
+    miner.stop()
+
+## 4. Run app client
 
 Make sure to run the chain node first.
 

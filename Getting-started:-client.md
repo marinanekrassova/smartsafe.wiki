@@ -72,7 +72,7 @@ Start mining (this is a resource hog, so run it seconds before you run the clien
     // then stop mining (just not to burn heat in vain)
     miner.stop();
 
-#### Private chain developer info
+#### Private chain -- developer only
 
 > "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started.
 
@@ -120,9 +120,12 @@ To stop it, run
 
     miner.stop()
 
-## 4. Run app client
+## 4. Run app
+Make sure to run the chain node first. To run Electron app:
 
-Make sure to run the chain node first.
+    npm run-script electron
+
+#### Run client -- developer only
 
 #### Linux
 
@@ -132,12 +135,3 @@ Make sure to run the chain node first.
 
     npm start       # run client
 
-To run Electron app:
-
-    npm run-script electron
-
-_If you get error window on opening app, close it, go to `/client` folder and delete all files that look like `.node-xmlhttprequest-sync-xxxxx`. App should now open._
-
-_*NB!* There is no error window on Linux, but you still need to go and delete `.node-xmlhttprequest-sync-xxxxx` files from `/client`._
-
-On first run, Dropbox login window will open in a new browser tab. Login in and give app permission to use a folder in your Dropbox (the folder will be generated for you). You can close the tab after authentication.

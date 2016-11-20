@@ -4,6 +4,8 @@ In order to run this app, you need Node 6.9 >= and npm. Instructions for it: htt
 
 Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or create a Dropbox developer app (example of what the file should look like is in the client directory).
 
+Missing ./chain/solc.exe -- email one of us for it
+
 ## Install 
 
     cd smartsafe/client

@@ -4,8 +4,7 @@
     * App is able to create a connection to Ethereum network if it has been started before launching app.
     * Application runs on local private chain.
     * It is possible to upload files to Dropbox through GUI.
-    * File is automatically encrypted before upload.
-    * After upload, file hash is pushed to blockchain network.
+    * File is automatically encrypted before upload..
     * It is possible to delete files from Dropbox
     * User registration is implemented in REST service
  * Known bugs
@@ -19,3 +18,4 @@
     * Sharing between users.
     * Decrypting files through GUI (functionality exists, GUI part is not done yet).
     * Storing link to shared file in REST service.
+    * Sending file hash to blockchain after file upload

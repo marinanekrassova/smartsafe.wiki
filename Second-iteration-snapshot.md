@@ -15,10 +15,18 @@ Also, uploading files has currently a major limitation that it’s only possible
 RESTful web service, on the other hand, is mainly complete. So is file encryption and decryption functionality and Dropbox API. 
 
 ## Build process
-The build and test lifecycle is presented here in the wiki, [here](https://github.com/marinan87/smartsafe/wiki/Getting-started:-client) and [here](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server). The client and the server have both test tasks that are run by the committers. However, since the prototype has been changing rapidly, the test-coverage can be lacking (client-side), but more integration tasks will be added during the 3rd iteration to ensure the robustness of the final release.
+The build and test lifecycle is presented here in the wiki:
+* [Client](https://github.com/marinan87/smartsafe/wiki/Getting-started:-client)
+* [Server](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server). 
+
+The client and the server have both test tasks that are run by the committers. However, since the prototype has been changing rapidly, the test-coverage can be lacking (client-side), but more integration tasks will be added during the 3rd iteration to ensure the robustness of the final release.
 
 ## Requirements
-All requirements are noted in our wiki ([Functional](https://github.com/marinan87/smartsafe/wiki/Requirements-(functional)) and [Non-Functional](https://github.com/marinan87/smartsafe/wiki/Requirements-(non-functional))). Preliminary UI prototype can be found [here](https://github.com/marinan87/smartsafe/wiki/UI-prototype).
+All requirements are noted in our wiki:
+* [Functional](https://github.com/marinan87/smartsafe/wiki/Requirements-(functional)
+* [Non-Functional](https://github.com/marinan87/smartsafe/wiki/Requirements-(non-functional)). 
+
+Preliminary UI prototype can be found [**here**](https://github.com/marinan87/smartsafe/wiki/UI-prototype). 
 
 ##Scope
 

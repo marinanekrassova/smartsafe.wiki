@@ -1,3 +1,12 @@
+## Table of Contents
+1. [Application](#application)
+2. [Build process](#build-process)
+3. [Requirements](#requirements)
+4. [Scope](#scope)
+5. [Release notes](#release-notes)
+6. [Collaboration infrastructure](#collaboration-infrastructure)
+
+
 ## Application
 
 Unfortunately, all functionality planned for this iteration was not completed, some functionality is needed to be pushed towards early 3rd iteration.
@@ -17,13 +26,13 @@ RESTful web service, on the other hand, is mainly complete. So is file encryptio
 ## Build process
 The build and test lifecycle is presented here in the wiki:
 * [Client](https://github.com/marinan87/smartsafe/wiki/Getting-started:-client)
-* [Server](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server). 
+* [Server](https://github.com/marinan87/smartsafe/wiki/Getting-started:-server)
 
 The client and the server have both test tasks that are run by the committers. However, since the prototype has been changing rapidly, the test-coverage can be lacking (client-side), but more integration tasks will be added during the 3rd iteration to ensure the robustness of the final release.
 
 ## Requirements
 All requirements are noted in our wiki:
-* [Functional](https://github.com/marinan87/smartsafe/wiki/Requirements-(functional)
+* [Functional](https://github.com/marinan87/smartsafe/wiki/Requirements-(functional))
 * [Non-Functional](https://github.com/marinan87/smartsafe/wiki/Requirements-(non-functional)). 
 
 Preliminary UI prototype can be found [**here**](https://github.com/marinan87/smartsafe/wiki/UI-prototype). 
@@ -41,6 +50,6 @@ Our web service provides the contacts for the client and from there he will have
 However, since public Ethereum blockchain costs real money, the final release will be using a private chain, but this is a minor concern - all private chains are are essentially chains just with limited user access and with zero usage fees.
 
 ## Release notes
-[Release notes](https://github.com/marinan87/smartsafe/wiki/Release-notes)
+Release notes can be found here: [Release notes](https://github.com/marinan87/smartsafe/wiki/Release-notes)
 
 ## Collaboration infrastructure

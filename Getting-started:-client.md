@@ -71,7 +71,7 @@ The instructions for setting up the chain's configuration: https://billmarino2.g
 
 Start geth console (**if it starts generating DAG, it is a good idea to let it end that process before continuing**). The password is "pwd"
 
-    geth --unlock=0 --datadir ~/Ethereum/datadir --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
+    geth --unlock=0 --datadir ./chain/testnet --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
 Start mining (this is a resource hog, so run it seconds before you run the client in chapter 4) and **skip to chapter 4** 
 
@@ -84,19 +84,19 @@ Start mining (this is a resource hog, so run it seconds before you run the clien
 
 #### Private chain -- developer only
 
-> "init ~/Ethereum/testnet/TestGenesis.json" is only required the first time the chain is started.
+> "init ./chain/testnet/TestGenesis.json" is only required the first time the chain is started.
 
-geth --datadir ~/Ethereum/datadir init ~/Ethereum/testnet/TestGenesis.json
+geth --datadir ./chain/testnet init ./chain/testnet/CustomGenesis.json
 
 > It is recommended practice that for **testing** you use an alternative data directory and ports so that you never even accidentally clash with your live running node
 
 > Don't use --dev, as it is being depracated.
 
-If you have a geth node running, you can attach another geth instance to it using: 
+If you have a geth node running, you can attach another geth instance to it using: `geth attach ipc:/{Ethereum_datadir_path}/geth.ipc`
  
-    geth attach ipc:/Ethereum_datadir_path/geth.ipc
+    geth attach ipc:./chain/testnet/geth.ipc
 
-Now you’ll need to initialize a new account on the testnest, and set it as your etherbase (the address that will receive mining rewards). In the javascript console type:
+Now you’ll need to initialize a new account on the testnet, and set it as your etherbase (the address that will receive mining rewards). In the javascript console type:
  
     personal.newAccount("password")
 
@@ -108,7 +108,7 @@ Now we’ll set it as the etherbase:
 
 ## 3. Geth setup (Windows)
 Read the instructions for Linux first.
-Download geth.msi [here](https://ethereum.github.io/go-ethereum/downloads/). Place it in the cloned directory.
+Download geth.msi [here](https://ethereum.github.io/go-ethereum/downloads/). Place it in the `client/` directory.
 
 Start off with running (**in the client dir, as an administrator. If it starts generating DAG, it is a good idea to let it end that process before continuing**)
 

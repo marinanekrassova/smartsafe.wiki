@@ -2,13 +2,13 @@ This page will do it's best to help you get our application up and running.
 
 ## Table of Contents
 
-1. [Prerequisites](#prerequisites)
-2. [Install](#install)
-3. [Test environment setup for developers](#1-testing-env-setup-for-developers-linux-is-the-best-choice-here)
-4. [Geth setup for Linux](#2-geth-setup-linux)
-5. [Geth setup for Windows](#2-geth-setup-windows)
-6. [Running the app](#run-app)
-7. [Tests](#tests)
+1. [Prerequisites](#1-prerequisites)
+2. [Install](#2-install)
+3. [Test environment setup for developers](#3-testing-env-setup-for-developers-linux-is-the-best-choice-here)
+4. [Geth setup for Linux](#4-geth-setup-linux)
+5. [Geth setup for Windows](#5-geth-setup-windows)
+6. [Running the app](#6-run-app)
+7. [Tests](#7-tests)
 
 
 ## 1. Prerequisites
@@ -25,7 +25,7 @@ Missing ./chain/solc.exe -- email one of us for it
     npm install
 
 This will install, update and build all required dependencies for electron app. 
-Blockchain still needs to be installed and set up separately, see chapters [4. Geth setup for Linux](#2-geth-setup-linux) and [5. Geth setup for Windows](#2-geth-setup-windows)
+Blockchain still needs to be installed and set up separately, see chapters [4. Geth setup for Linux](#4-geth-setup-linux) and [5. Geth setup for Windows](#5-geth-setup-windows)
 
 
 **Things to note:**

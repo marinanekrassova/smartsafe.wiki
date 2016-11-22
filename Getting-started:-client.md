@@ -4,9 +4,9 @@ This page will do it's best to help you get our application up and running.
 
 1. [Prerequisites](#prerequisites)
 2. [Install](#install)
-3. [Test environment setup for developers](##1-testing-env-setup-for-developers-linux-is-the-best-choice-here)
-4. [Geth setup for Linux](##2-geth-setup-linux)
-5. [Geth setup for Windows](##2-geth-setup-windows)
+3. [Test environment setup for developers](#1-testing-env-setup-for-developers-linux-is-the-best-choice-here)
+4. [Geth setup for Linux](#2-geth-setup-linux)
+5. [Geth setup for Windows](#2-geth-setup-windows)
 6. [Running the app](#run-app)
 7. [Tests](#tests)
 
@@ -19,10 +19,14 @@ Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or cr
 
 Missing ./chain/solc.exe -- email one of us for it
 
-## 2. Install 
+## 2. Install application
 
     cd smartsafe/client
     npm install
+
+This will install, update and build all required dependencies for electron app. 
+Blockchain still needs to be installed and set up separately, see chapters [4. Geth setup for Linux](#2-geth-setup-linux) and [5. Geth setup for Windows](#2-geth-setup-windows)
+
 
 **Things to note:**
 

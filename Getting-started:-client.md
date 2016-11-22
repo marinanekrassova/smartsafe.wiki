@@ -1,4 +1,17 @@
-## Prerequisites
+This page will do it's best to help you get our application up and running.
+
+## Table of Contents
+
+1. [Prerequisites](#prerequisites)
+2. [Install](#install)
+3. [Test environment setup for developers](##1-testing-env-setup-for-developers-linux-is-the-best-choice-here)
+4. [Geth setup for Linux](##2-geth-setup-linux)
+5. [Geth setup for Windows](##2-geth-setup-windows)
+6. [Running the app](#run-app)
+7. [Tests](#tests)
+
+
+## 1. Prerequisites
 
 In order to run this app, you need Node 6.9 >= and npm. Instructions for it: http://blog.teamtreehouse.com/install-node-js-npm-windows (if you're a Linux user, we trust you're smart enough to know how to do it yourself)
 
@@ -6,7 +19,7 @@ Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or cr
 
 Missing ./chain/solc.exe -- email one of us for it
 
-## Install 
+## 2. Install 
 
     cd smartsafe/client
     npm install
@@ -26,7 +39,7 @@ Missing ./chain/solc.exe -- email one of us for it
          rm -rf ./node_modules && npm install
 
 
-## 1. Testing env setup for developers (Linux is the best choice here)
+## 3. Testing env setup for developers (Linux is the best choice here)
 
 **This section is for developers, normal users don't need this**
 
@@ -56,7 +69,7 @@ After that you can run the client.
 
     ./client.sh
 
-## 2. Geth setup (Linux)
+## 4. Geth setup (Linux)
 
 ### Install Geth 
 
@@ -73,7 +86,7 @@ Start geth console (**if it starts generating DAG, it is a good idea to let it e
 
     geth --unlock=0 --datadir ./chain/testnet --ipcpath geth.ipc --nodiscover --networkid 45678 --port 30310 --rpc --rpcaddr "localhost" --rpcport 8110 --rpcapi "db,eth,net,web3" --rpccorsdomain="localhost" --maxpeers 0 --verbosity 6 --pprof --pprofport 6110 console
 
-Start mining (this is a resource hog, so run it seconds before you run the client in chapter 4) and **skip to chapter 4** 
+Start mining (this is a resource hog, so run it seconds before you run the client in chapter 4) and **skip to [chapter 6](#run-app)** 
 
     // starting miner
     miner.start(8);
@@ -106,7 +119,7 @@ Now we’ll set it as the etherbase:
 
 #### Public ($$$) TODO!
 
-## 3. Geth setup (Windows)
+## 5. Geth setup (Windows)
 Read the instructions for Linux first.
 Download geth.msi [here](https://ethereum.github.io/go-ethereum/downloads/). Place it in the `client/` directory.
 
@@ -130,7 +143,7 @@ To stop it, run
 
     miner.stop()
 
-## 4. Run app
+## 6. Run app
 Make sure to run the chain node first. To run Electron app:
 
     npm run-script electron
@@ -145,3 +158,7 @@ Make sure to run the chain node first. To run Electron app:
 
     npm start       # run client
 
+## 7. Tests
+Run
+
+    npm test

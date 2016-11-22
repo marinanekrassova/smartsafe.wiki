@@ -11,15 +11,25 @@ Missing ./chain/solc.exe -- email one of us for it
     cd smartsafe/client
     npm install
 
-There is dependency `scrypt`, which uses `node-gyp` to build itself. If you run into errors during initial `npm install`, try to install `node-gyp` following instructions [here](https://github.com/nodejs/node-gyp).
+**Things to note:**
 
-_In Windows environment with VS Update 3 installed `npm` might be pointing to wrong version of `node-gyp`, see SO answer at https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3_
+* There are some dependencies, which uses `node-gyp` to build themselves. If you run into errors during initial `npm install`, try to install `node-gyp` following instructions [**here**](https://github.com/nodejs/node-gyp).
+   
+    _In Windows environment with VS Update 3 installed `npm` might be pointing to wrong version of `node-gyp`, see SO answer at https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3_
 
-_If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)_
+    _If you get errors like `EACCES: Permission denied` when running `npm install`, specifically about installing `scrypt`, try to run it with `--unsafe-perm` flag. [See reasons here.](https://github.com/nodejs/node-gyp/issues/454#issuecomment-134140378)_
 
-_Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership. **There are times when you do not want to change ownership** of the default directory that npm uses (i.e. /usr)_ https://docs.npmjs.com/getting-started/fixing-npm-permissions
+    _Another possible reason: some file/folder in node_modules has owner screwed up. Run `sudo chown {user}:{group} . -R` to reclaim ownership. **There are times when you do not want to change ownership** of the default directory that npm uses (i.e. /usr)_ https://docs.npmjs.com/getting-started/fixing-npm-permissions
+
+* If `npm install` fails because of `node-gyp` issues, fix them first. Then remove all installed node modules and try again. It's necessary to remove all modules because some of them may have installed correctly but failed to run postinstall scripts because of `node-gyp` errors.
+
+         rm -rf ./node_modules && npm install
+
 
 ## 1. Testing env setup for developers (Linux is the best choice here)
+
+**This section is for developers, normal users don't need this**
+
 ### Install testrpc & truffle
 Testrpc is a faster testing alternative to geth. For testrpc you’ll need Python and pip.
 
@@ -112,7 +122,7 @@ Then cd into C:\Users\...\smartsafe\client\chain\testnet (... being unique to ea
 
 It should say "Welcome to the Geth JavaScript console!"
 
-Now, start the miner (this is a resource hog, so run it seconds before you run the client) 
+Now, start the miner by typing following command into Geth JS console (this is a resource hog, so run it seconds before you run the client) 
 
     miner.start()
 

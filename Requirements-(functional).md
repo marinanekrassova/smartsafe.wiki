@@ -4,7 +4,9 @@
 
 <tr><td>FR2</td><td>Encryption and decryption the file with user's keys</td><td><a href="https://github.com/marinan87/smartsafe/issues/1">#1</a>,<a href="https://github.com/marinan87/smartsafe/issues/33">#33</a>,<a href="https://github.com/marinan87/smartsafe/issues/20">#20</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a></td></tr>
 
-<tr><td>FR3</td><td>Uploading (encrypted) file to Dropbox and sharing it</td><td><a href="https://github.com/marinan87/smartsafe/issues/31">#31</a>, <a href="https://github.com/marinan87/smartsafe/issues/34">#34</a>,<a href="https://github.com/marinan87/smartsafe/issues/38">#38</a></td></tr>
+<tr><td>FR3</td><td>Uploading (encrypted) file to Dropbox and sharing it<br>
+<a href="https://github.com/marinan87/smartsafe/wiki/UI-prototype">Prototype for the main view</a>
+</td><td><a href="https://github.com/marinan87/smartsafe/issues/31">#31</a>, <a href="https://github.com/marinan87/smartsafe/issues/34">#34</a>,<a href="https://github.com/marinan87/smartsafe/issues/38">#38</a></td></tr>
 
 <tr><td>FR4</td><td>Removing the (encrypted) file from Dropbox and/or unsharing it [iteration 3]</td><td><a href="https://github.com/marinan87/smartsafe/issues/34">#34</a>, <a href="https://github.com/marinan87/smartsafe/issues/42">#42</a>,<a href="https://github.com/marinan87/smartsafe/issues/43">#43</a></td></tr>
 

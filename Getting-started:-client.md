@@ -3,7 +3,7 @@ This page will do it's best to help you get our application up and running.
 ## Table of Contents
 
 1. [Prerequisites](#1-prerequisites)
-2. [Install](#2-install)
+2. [Install](#2-install-application)
 3. [Test environment setup for developers](#3-testing-env-setup-for-developers-linux-is-the-best-choice-here)
 4. [Geth setup for Linux](#4-geth-setup-linux)
 5. [Geth setup for Windows](#5-geth-setup-windows)

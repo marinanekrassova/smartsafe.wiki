@@ -9,15 +9,12 @@ This page will do it's best to help you get our application up and running.
 5. [Geth setup for Windows](#5-geth-setup-windows)
 6. [Running the app](#6-run-app)
 7. [Tests](#7-tests)
+8. [Troubleshooting](#8-troubleshooting)
 
 
 ## 1. Prerequisites
 
 In order to run this app, you need Node 6.9 >= and npm. Instructions for it: http://blog.teamtreehouse.com/install-node-js-npm-windows (if you're a Linux user, we trust you're smart enough to know how to do it yourself)
-
-Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or create a Dropbox developer app (example of what the file should look like is in the client directory).
-
-Missing ./chain/solc.exe -- email one of us for it
 
 ## 2. Install application
 
@@ -166,3 +163,9 @@ Make sure to run the chain node first. To run Electron app:
 Run
 
     npm test
+
+## 8. Troubleshooting
+
+Error: Cannot find module '../dropbox-auth.json' -- email one of us for it or create a Dropbox developer app (example of what the file should look like is in the client directory).
+
+Missing ./chain/solc.exe -- email one of us for it

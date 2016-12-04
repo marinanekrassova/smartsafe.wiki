@@ -135,7 +135,7 @@ Now you can start geth from (**you'll need to enter the password "pwd" for unloc
     .\start-geth.bat
 
 Then cd into C:\Users\...\smartsafe\client\chain\testnet (... being unique to each user) and run
-    .\geth.exe attach
+    geth.exe attach
 
 It should say "Welcome to the Geth JavaScript console!"
 

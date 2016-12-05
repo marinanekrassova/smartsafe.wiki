@@ -98,7 +98,7 @@ Start mining (this is a resource hog, so run it seconds before you run the clien
     // then stop mining (just not to burn heat in vain)
     miner.stop();
 
-#### Private chain -- developer only
+#### Private chain -- developer only (this is already done by default)
 
 > "init ./chain/testnet/TestGenesis.json" is only required the first time the chain is started.
 

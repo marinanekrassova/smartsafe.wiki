@@ -16,7 +16,8 @@ same file they uploaded previously.</td><td>
 </td></tr>
 <tr><td>NFR3</td><td>Supportability</td><td>At least 80% of code should be covered with unit test, so that changes are easily made and bugs are found fast</td><td>
 <a href="https://github.com/marinan87/smartsafe/issues/29">#29</a>,
-<a href="https://github.com/marinan87/smartsafe/issues/30">#30</a>
+<a href="https://github.com/marinan87/smartsafe/issues/30">#30</a>,
+<a href="https://github.com/marinan87/smartsafe/issues/77">#70</a>
 </td></tr>
 <tr><td>NFR4</td><td>Usability</td><td>User should have to create only one account to use an application. He shouldn't have to create accounts for all systems, that are used by application (eg. Ethereum, Dropbox).</td><td>
 <a href="https://github.com/marinan87/smartsafe/issues/13">#13</a>

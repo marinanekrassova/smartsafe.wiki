@@ -78,7 +78,7 @@ After that you can run the client.
 
 Follow the instructions here: https://github.com/ethereum/go-ethereum/wiki/Building-Ethereum
 
-### Run Geth
+### Run Geth (as root)
 
 #### Private chain
 The instructions for setting up the chain's configuration: https://billmarino2.github.io/general/2015/12/09/JURIX-2015-setting-up-an-ethereum-testnet.html
@@ -122,7 +122,7 @@ Now we’ll set it as the etherbase:
 
 #### Public ($$$) TODO!
 
-## 5. Geth setup (Windows)
+## 5. Geth setup (Windows) -- (as Admin)
 Read the instructions for Linux first.
 Download and run the installer from [here](https://ethereum.github.io/go-ethereum/downloads/).
 
@@ -145,12 +145,12 @@ To stop it, run
 
     miner.stop()
 
-## 6. Run app
+## 6. Run app (as root/Admin)
 Make sure to run the chain node first. To run Electron app:
 
     npm run-script electron
 
-#### Run client -- developer only
+#### Run client -- developer only (as root/Admin)
 
 #### Linux
 

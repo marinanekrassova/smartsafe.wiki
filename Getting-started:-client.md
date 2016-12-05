@@ -124,7 +124,7 @@ Now we’ll set it as the etherbase:
 
 ## 5. Geth setup (Windows)
 Read the instructions for Linux first.
-Download geth.msi [here](https://ethereum.github.io/go-ethereum/downloads/). Place it in the `client/` directory.
+Download and run the installer from [here](https://ethereum.github.io/go-ethereum/downloads/).
 
 Start off with running (**in the client dir, as an administrator. If it starts generating DAG, it is a good idea to let it end that process before continuing**)
 

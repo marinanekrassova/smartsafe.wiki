@@ -128,8 +128,7 @@ Download and run the installer from [here](https://ethereum.github.io/go-ethereu
 
 Start off with running (**in the client dir, as an administrator. If it starts generating DAG, it is a good idea to let it end that process before continuing**)
 
-This opens the geth console and create a new account and assign it to etherbase (like in previous section).
-Now you can start geth from (**you'll need to enter the password "pwd" for unlocking the account**)
+**you'll need to enter the password "pwd" for unlocking the account!**
 
     .\start-geth.bat
 

@@ -81,17 +81,25 @@ Some notes:
 ** Currently putting one file into chain would cost around 4-5 cents (TODO verify this)
 ** If possible, we should find a way to make transactions take less gas (1 cent would be good)
 * Usability is very important
-* If 
-kasutaja tahab mugavust
+* 
+* One possible enhancement: E-mail integration
+** User gets an email with file he needs to sign
+** He signs it (through our app?), sends signed file back via e-mail
+** File is also backed up on the chain.
 telefoniapp?
-meiliintegratsioon
-- allkirjastad faili, saadad chaini + edasi/tagasi teisele inimesele jne
-jagamise channel peaks olema turvaline - smart contract
-lightning network - vahekiht - uurida, kas ja kui kaugele on ethereumil arendatud
-- lahendaks sakleeritavuse, kiiruse?, etheri ja gasi liigutamise
+* Sharing channel needs to be secure (smart contracts are better for this than central server)
+* Read about 'lightning network' - if there is an equivalent for Ethereum, how far has it been developed etc
+** It would solve many problems with scalability, speed, (ether and gas management?)
+* What we should figure out and write down to make it a real thing:
+** Value propositions (for example use business model canvas)
+*** More specific client segments
+*** Concurents
+*** Risk management
+*** Time management??
+*** Use cases
 
-value propositionid - riskide maandamine, aja s''stmine
-kliendisegmendid, konkurendid, use case'id (nt businesse model canvas)
+* Our app at it's current state is best used for archiving
+
 
 hackathon
 

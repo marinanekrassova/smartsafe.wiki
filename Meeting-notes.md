@@ -101,13 +101,4 @@ Some notes:
  * For accountants it would be important that we could guarantee that file would still be accessible and in the same condition in 7 years, since it's required they keep all files for that long.
  * Possibly apartment co-operatives (korteriühistud), but in this case desktop app might not cut it - we'd probably need a web app, since it doesn't need installing and is more comfortable to access.
 * Another possible enhancement: backing data up into multiple locations, for example using (local) database in addition to Dropbox.
-
-
-hackathon
-
-v''rtust saab pigem sellest, kes on dokumendi osapool, kes on andnud oma n]usoleku vms (allkirja)
-
-kui allkiri juurde panna, siis on teine toode
-
-]iguslik v''rtus allkirjaga(nt diigallkirjastatud)
-ja kui bc account on seotud reaalse isikuga (pluss kolmas osapool)
+* A file would have legal value if it was signed and if blockchain account was connected to a real person (who us verified by a third party, like the police).

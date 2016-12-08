@@ -73,6 +73,9 @@ Supervisor objected to our solution of using "age-old" technologies (REST) when 
 * functional requirements need to be revised together with representatives of potential clients
 * strive to have constant feedback from clients and make adaptations in an agile way
 
+## 24.11.2016 - Italians
+Notes to be added
+
 
 ## 08.12.2016 - Meeting with Ignite
 Some notes:

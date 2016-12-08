@@ -78,27 +78,30 @@ Supervisor objected to our solution of using "age-old" technologies (REST) when 
 Some notes:
 * End user doesn't want to deal with explicitly handling payment (handling gas/ether). On the other hand, having a small monthly fee would be okay.
 * We should be aware of Ethereum shortcomings - transactions per second, cost of a transaction etc
-** Currently putting one file into chain would cost around 4-5 cents (TODO verify this)
-** If possible, we should find a way to make transactions take less gas (1 cent would be good)
+ * Currently putting one file into chain would cost around 4-5 cents (TODO verify this)
+ * If possible, we should find a way to make transactions take less gas (1 cent would be good)
 * Usability is very important
-* 
 * One possible enhancement: E-mail integration
-** User gets an email with file he needs to sign
-** He signs it (through our app?), sends signed file back via e-mail
-** File is also backed up on the chain.
-telefoniapp?
+ * User gets an email with file he needs to sign
+ * He signs it (through our app?), sends signed file back via e-mail
+ * File is also backed up on the chain.
+* Mobile app is also possibility for convenience and usability
 * Sharing channel needs to be secure (smart contracts are better for this than central server)
 * Read about 'lightning network' - if there is an equivalent for Ethereum, how far has it been developed etc
-** It would solve many problems with scalability, speed, (ether and gas management?)
+ * It would solve many problems with scalability, speed, (ether and gas management?)
 * What we should figure out and write down to make it a real thing:
-** Value propositions (for example use business model canvas)
-*** More specific client segments
-*** Concurents
-*** Risk management
-*** Time management??
-*** Use cases
-
+ * Value propositions (for example use business model canvas)
+    * More specific client segments
+    * Concurents
+    * Risk management
+    * Time management??
+    * Use cases
 * Our app at it's current state is best used for archiving
+ * One possible use case would be accountants/book-keepers
+ * Possibly apartment co-operatives (korteriühistud), but in this case desktop app might not cut it - we'd probably need a web app.
+
+andmete duubeldamine (nt ka kohalikku db'sse)
+fail publiic hashiga kinitatud, garanteerib et fail on 7 aast ap'rast veel samas konditsioonis j ak'ttesaadav
 
 
 hackathon
@@ -107,14 +110,5 @@ v''rtust saab pigem sellest, kes on dokumendi osapool, kes on andnud oma n]usole
 
 kui allkiri juurde panna, siis on teine toode
 
-praegune lahendus toimib ainult arhiveerimise jaoks
-
 ]iguslik v''rtus allkirjaga(nt diigallkirjastatud)
 ja kui bc account on seotud reaalse isikuga (pluss kolmas osapool)
-
-raamatupidamine - k]ik kes peavad oma andmeid arhiveerima
-
-andmete duubeldamine (nt ka kohalikku db'sse)
-fail publiic hashiga kinitatud, garanteerib et fail on 7 aast ap'rast veel samas konditsioonis j ak'ttesaadav
-
-korteri[histud?

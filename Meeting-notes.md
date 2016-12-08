@@ -72,3 +72,41 @@ Supervisor objected to our solution of using "age-old" technologies (REST) when 
 * turned out that the high-level architecture diagram is really needed
 * functional requirements need to be revised together with representatives of potential clients
 * strive to have constant feedback from clients and make adaptations in an agile way
+
+
+## 08.12.2016 - Meeting with Ignite
+Some notes:
+* End user doesn't want to deal with explicitly handling payment (handling gas/ether). On the other hand, having a small monthly fee would be okay.
+* We should be aware of Ethereum shortcomings - transactions per second, cost of a transaction etc
+** Currently putting one file into chain would cost around 4-5 cents (TODO verify this)
+** If possible, we should find a way to make transactions take less gas (1 cent would be good)
+* Usability is very important
+* If 
+kasutaja tahab mugavust
+telefoniapp?
+meiliintegratsioon
+- allkirjastad faili, saadad chaini + edasi/tagasi teisele inimesele jne
+jagamise channel peaks olema turvaline - smart contract
+lightning network - vahekiht - uurida, kas ja kui kaugele on ethereumil arendatud
+- lahendaks sakleeritavuse, kiiruse?, etheri ja gasi liigutamise
+
+value propositionid - riskide maandamine, aja s''stmine
+kliendisegmendid, konkurendid, use case'id (nt businesse model canvas)
+
+hackathon
+
+v''rtust saab pigem sellest, kes on dokumendi osapool, kes on andnud oma n]usoleku vms (allkirja)
+
+kui allkiri juurde panna, siis on teine toode
+
+praegune lahendus toimib ainult arhiveerimise jaoks
+
+]iguslik v''rtus allkirjaga(nt diigallkirjastatud)
+ja kui bc account on seotud reaalse isikuga (pluss kolmas osapool)
+
+raamatupidamine - k]ik kes peavad oma andmeid arhiveerima
+
+andmete duubeldamine (nt ka kohalikku db'sse)
+fail publiic hashiga kinitatud, garanteerib et fail on 7 aast ap'rast veel samas konditsioonis j ak'ttesaadav
+
+korteri[histud?

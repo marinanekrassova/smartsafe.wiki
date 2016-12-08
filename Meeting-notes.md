@@ -97,11 +97,10 @@ Some notes:
     * Time management??
     * Use cases
 * Our app at it's current state is best used for archiving
- * One possible use case would be accountants/book-keepers
- * Possibly apartment co-operatives (korteriühistud), but in this case desktop app might not cut it - we'd probably need a web app.
-
-andmete duubeldamine (nt ka kohalikku db'sse)
-fail publiic hashiga kinitatud, garanteerib et fail on 7 aast ap'rast veel samas konditsioonis j ak'ttesaadav
+ * One possible use case would be accountants/book-keepers.
+ * For accountants it would be important that we could guarantee that file would still be accessible and in the same condition in 7 years, since it's required they keep all files for that long.
+ * Possibly apartment co-operatives (korteriühistud), but in this case desktop app might not cut it - we'd probably need a web app, since it doesn't need installing and is more comfortable to access.
+* Another possible enhancement: backing data up into multiple locations, for example using (local) database in addition to Dropbox.
 
 
 hackathon

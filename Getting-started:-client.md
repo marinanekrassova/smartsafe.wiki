@@ -6,8 +6,8 @@ This page will do it's best to help you get our application up and running.
 2. [Install](#2-install-application)
 3. [Test environment setup for developers](#3-testing-env-setup-for-developers-linux-is-the-best-choice-here)
 4. [Geth setup for Linux](#4-geth-setup-linux)
-5. [Geth setup for Windows](#5-geth-setup-windows)
-6. [Running the app](#6-run-app)
+5. [Geth setup for Windows](#5-geth-setup-windows----as-admin)
+6. [Running the app](#6-run-app-as-rootadmin)
 7. [Tests](#7-tests)
 
 ## 1. Prerequisites

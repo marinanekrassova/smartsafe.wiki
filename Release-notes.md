@@ -6,7 +6,7 @@
     * It is possible to upload files to Dropbox through GUI.
     * File is automatically encrypted before upload.
     * It is possible to delete files from Dropbox.
-    * User registration is implemented in REST service.
+    * User registration, logging in and obtaining public key of a user is implemented in REST service.
  * Known bugs
     * App doesn't connect to blockchain network if it was started before launching app.
     * When file upload completes, cloud upload button should turn into green checkmark.

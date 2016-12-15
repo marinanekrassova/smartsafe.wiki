@@ -31,3 +31,8 @@
     * Showing message to user if he tries to upload a file that is already in his Dropbox.
     * Showing visual indication if file upload is complete.
     
+
+* **0.1.1**
+ * Bug fixes
+    * Downloaded file is now written fully to disc before being decrypted.
+    * Hash comparison takes into account that file may have been removed from dropbox.

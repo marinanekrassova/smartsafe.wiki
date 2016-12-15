@@ -8,7 +8,7 @@
 <a href="https://github.com/marinan87/smartsafe/wiki/UI-prototype">Prototype for the main view</a>
 </td><td><a href="https://github.com/marinan87/smartsafe/issues/31">#31</a>, <a href="https://github.com/marinan87/smartsafe/issues/34">#34</a>,<a href="https://github.com/marinan87/smartsafe/issues/38">#38</a></td></tr>
 
-<tr><td>FR4</td><td>Removing the (encrypted) file from Dropbox <i>and/or unsharing it</i> (Didn't have time to implement sharing)</td><td><a href="https://github.com/marinan87/smartsafe/issues/34">#34</a>, <a href="https://github.com/marinan87/smartsafe/issues/42">#42</a>,<a href="https://github.com/marinan87/smartsafe/issues/43">#43</a></td></tr>
+<tr><td>FR4</td><td>Removing the (encrypted) file from Dropbox <i>and/or unsharing it</i> (#42 is unfinished due to FR5)</td><td><a href="https://github.com/marinan87/smartsafe/issues/34">#34</a>, <a href="https://github.com/marinan87/smartsafe/issues/42">#42</a>,<a href="https://github.com/marinan87/smartsafe/issues/43">#43</a></td></tr>
 
 <tr><td>FR5</td><td><a href="https://github.com/marinan87/smartsafe/wiki/Requirements-(functional):-sharing-a-file"><i>Notifying the user of a file being shared</i></a> (Didn't have time to implement this)</td><td><a href="https://github.com/marinan87/smartsafe/issues/18">#18</a>,<a href="https://github.com/marinan87/smartsafe/issues/19">#19</a>,<a href="https://github.com/marinan87/smartsafe/issues/10">#10</a>,<a href="https://github.com/marinan87/smartsafe/issues/41">#41</a>,<a href="https://github.com/marinan87/smartsafe/issues/42">#42</a></td></tr>
 

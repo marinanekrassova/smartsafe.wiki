@@ -1,7 +1,7 @@
 <table>
 <tr><th>Req. ID</th><th>Category</th><th>Description</th><th>Issue nr.</th></tr>
 <tr><td>NFR1</td><td>Confidentiality</td><td>the app encrypts the files before uploading to Dropbox and the file can
-only be decrypted with the private key that the user or recipient holds</td><td>
+only be decrypted with the private key that the user or recipient holds. #17 Unfinished due to lack of time</td><td>
 <a href="https://github.com/marinan87/smartsafe/issues/17">#17</a>,
 <a href="https://github.com/marinan87/smartsafe/issues/25">#25</a>,
 <a href="https://github.com/marinan87/smartsafe/issues/33">#33</a>,

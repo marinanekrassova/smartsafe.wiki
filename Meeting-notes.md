@@ -74,8 +74,9 @@ Supervisor objected to our solution of using "age-old" technologies (REST) when 
 * strive to have constant feedback from clients and make adaptations in an agile way
 
 ## 24.11.2016 - Italians
-Notes to be added
-
+* Met with some Italian entrepreneurs
+* Talked to them about our idea
+* Got some very good advice about pitching our app, looking for potential areas of use (patents, notary etc)
 
 ## 08.12.2016 - Meeting with Ignite
 Some notes:

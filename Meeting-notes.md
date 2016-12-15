@@ -1,3 +1,5 @@
+Estimated time: 20-25 hours
+
 Here we keep our notes from meetings with supervisor and clients.
 Please make sure that all important stuff discussed on these meetings has its trace on this page.
 If we decided on the meeting that some general action is required to be taken, make sure that the corresponding issue is  created in Project [Smartsafe-Org](https://github.com/marinan87/smartsafe/projects/3). This issue should be linked from corresponding action point on this page.

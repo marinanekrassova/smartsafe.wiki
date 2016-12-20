@@ -1,5 +1,14 @@
 Estimated time: 20-25 hours
 
+Feedback from reddit:
+Most useful:
+https://www.reddit.com/r/Accounting/comments/5igvgl/looking_for_feedback_on_our_software_application/
+
+https://www.reddit.com/r/ethereum/comments/5hyrb5/looking_for_advice_on_a_blockchain_idea/
+https://www.reddit.com/r/finance/comments/5igx75/looking_for_feedback_on_our_software_application/
+
+---
+
 Here we keep our notes from meetings with supervisor and clients.
 Please make sure that all important stuff discussed on these meetings has its trace on this page.
 If we decided on the meeting that some general action is required to be taken, make sure that the corresponding issue is  created in Project [Smartsafe-Org](https://github.com/marinan87/smartsafe/projects/3). This issue should be linked from corresponding action point on this page.

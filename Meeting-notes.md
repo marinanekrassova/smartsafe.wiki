@@ -16,6 +16,7 @@ Actual status of all created action points:
 Possible use cases
 - Create a system to claim ownership of cat pictures.
 
+Other notes:
 - Blockchain provides immutability, but not confidentiality
 - Most of the stuff on it is achieved via RandomFn or HashFn (not symmetric or asymmetric crypto)
 

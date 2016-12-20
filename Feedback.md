@@ -1,7 +1,7 @@
 Estimated time: 20-25 hours
 
-Feedback from reddit:
-Most useful:
+Feedback from reddit:  
+Most useful:  
 https://www.reddit.com/r/Accounting/comments/5igvgl/looking_for_feedback_on_our_software_application/
 
 https://www.reddit.com/r/ethereum/comments/5hyrb5/looking_for_advice_on_a_blockchain_idea/

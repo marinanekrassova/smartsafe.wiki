@@ -11,6 +11,14 @@ Actual status of all created action points:
 | 1 | we need to contact potential clients ASAP | [19.10](https://github.com/marinan87/smartsafe/wiki/Meeting-notes#19102016) | [#48](https://github.com/marinan87/smartsafe/issues/48) | Open |  |
 | 2 | non-functional requirements must be adapted | [19.10](https://github.com/marinan87/smartsafe/wiki/Meeting-notes#19102016) | [#49](https://github.com/marinan87/smartsafe/issues/49) | Open |  |
 
+## 08.12.2016 - Meeting with Priisalu
+
+Possible use cases
+- Create a system to claim ownership of cat pictures.
+
+- Blockchain provides immutability, but not confidentiality
+- Most of the stuff on it is achieved via RandomFn or HashFn (not symmetric or asymmetric crypto)
+
 
 ## 10.10.2016
 

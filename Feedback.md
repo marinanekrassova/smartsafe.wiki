@@ -24,10 +24,14 @@ Actual status of all created action points:
 
 Possible use cases
 - Create a system to claim ownership of cat pictures.
+- Archiving
+- Forensics
+- Notaries, but this market could prove the hardest to get into
 
 Other notes:
 - Blockchain provides immutability, but not confidentiality
 - Most of the stuff on it is achieved via RandomFn or HashFn (not symmetric or asymmetric crypto)
+- This timestamping needs legal weight when used out of a industry domain
 
 
 ## 10.10.2016

@@ -16,6 +16,3 @@ Any small to medium-sized companies needing extra security and privacy for their
 
 Software startups that use blockchains and do not have money to buy a more expensive infrastructure such as Guardtime to keep their critically important files safe.
 
-We intend to use our contacts, as well as Reddit and Habrahabr, to find these people.
-
-
